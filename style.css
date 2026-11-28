@@ -198,3 +198,5 @@ footer{padding:0 0 60px;}
 .dialog-title{font-family:'Fraunces',serif;font-size:26px;font-weight:600;margin:0 0 8px;}
 .dialog-body{font-size:15px;line-height:1.6;color:var(--ink-soft);margin:0;}
 .form-dialog .hs-form-wrap{margin-top:24px;}
+
+.visually-hidden{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0;}
