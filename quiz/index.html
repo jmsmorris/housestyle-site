@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Does Your Organization Need a Style Guide? Take the Two-Minute Quiz—Housestyle Co.</title>
+<meta name="description" content="Eight questions, about two minutes: find out how far your team's writing has drifted and whether your organization needs a style guide.">
+<meta name="robots" content="index, follow">
+<meta name="author" content="Jacob Morris">
+<link rel="canonical" href="https://housestyle.ca/quiz/">
+
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://housestyle.ca/quiz/">
+<meta property="og:site_name" content="Housestyle Co.">
+<meta property="og:title" content="Does your organization need a style guide? Take the two-minute quiz">
+<meta property="og:description" content="Eight questions, about two minutes: find out how far your team's writing has drifted and whether your organization needs a style guide.">
+<meta property="og:image" content="https://housestyle.ca/og-image.png">
+<meta property="og:locale" content="en_CA">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Does your organization need a style guide? Take the two-minute quiz">
+<meta name="twitter:description" content="Eight questions, about two minutes: find out how far your team's writing has drifted and whether your organization needs a style guide.">
+<meta name="twitter:image" content="https://housestyle.ca/og-image.png">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="../style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 fill=%22%23EDE4C8%22/><rect x=%2222%22 y=%2222%22 width=%2256%22 height=%2256%22 fill=%22none%22 stroke=%22%23B8402C%22 stroke-width=%228%22/></svg>">
+
+</head>
+<body>
+<div class="wrap">
+
+  <nav class="nav" aria-label="Primary">
+    <a class="wordmark" href="../index.html">Housestyle Co<span>.</span></a>
+    <div class="navlinks">
+      <a href="../index.html#services">Services</a>
+      <a href="../pricing/index.html">Pricing</a>
+      <a href="../blog/index.html">Blog</a>
+      <a class="nav-cta" href="../index.html#contact">Contact</a>
+    </div>
+  </nav>
+
+    <header class="article-header">
+    <p class="article-meta">Two-minute quiz</p>
+    <h1 class="article-title">Does your organization need a style guide?</h1>
+  </header>
+
+  <main>
+  <article class="article-body quiz">
+    <p>If your team's writing doesn't quite sound like one organization, this quiz shows how far it has drifted and what to do first. Eight questions, about two minutes. Your answers stay in your browser.</p>
+
+    <form id="quiz-form" novalidate>
+      <div id="quiz-questions"></div>
+      <p class="quiz-error" id="quiz-error" role="alert" hidden>Answer all eight questions to see your result.</p>
+      <button type="submit" class="btn btn-primary">See my result</button>
+    </form>
+
+    <section id="quiz-result" class="quiz-result" hidden aria-live="polite" tabindex="-1">
+      <p class="quiz-result-label">Your result</p>
+      <h2 id="result-title"></h2>
+      <p id="result-score" class="quiz-score"></p>
+      <p id="result-summary"></p>
+      <div id="result-gaps"></div>
+      <div class="cta-row" id="result-ctas"></div>
+      <p class="quiz-retake"><a href="#" id="quiz-retake">Retake the quiz</a></p>
+    </section>
+
+    <h2>How the quiz works</h2>
+    <p>Each answer scores zero, one, or two points, for a total out of 16. The questions cover the most common reasons a team's writing drifts apart: how many people write, whether anything is written down, how disagreements get settled, and what has changed recently. Your result points you to the posts and tools that match your biggest gaps.</p>
+  </article>
+  </main>
+
+<script>
+(function () {
+  var Q = [
+    {q: "How many people write for your organization in a typical month, counting staff, volunteers, and freelancers?",
+     a: [["Just one", 0], ["Two to four", 1], ["Five or more", 2]],
+     gap: "Several people are writing with no shared reference.",
+     link: ["../blog/why-everyone-writes-differently.html", "Why does everyone on my team write differently?"]},
+    {q: "Is there a written document that says how your organization writes?",
+     a: [["Yes, and people use it", 0], ["Yes, but it's out of date or nobody opens it", 1], ["No", 2]],
+     gap: "There's no working style guide for your writers to check.",
+     link: ["../blog/what-goes-into-a-style-guide.html", "What actually goes into a style guide"]},
+    {q: "When two people disagree on a style question (nonprofit or non-profit?), what usually happens?",
+     a: [["We check our guide", 0], ["One person decides from memory", 1], ["Whoever writes it last wins", 2]],
+     gap: "Style questions get settled from memory, or not at all.",
+     link: ["../blog/signs-youve-outgrown-unwritten-style-rules.html", "Seven signs you've outgrown your unwritten style rules"]},
+    {q: "Do your program and event names appear the same way everywhere?",
+     a: [["Always", 0], ["Mostly", 1], ["They vary", 2]],
+     gap: "Your names and terms aren't consistent across channels.",
+     link: ["../blog/what-goes-into-a-style-guide.html", "What actually goes into a style guide"]},
+    {q: "How long does it take a new writer to sound like your organization?",
+     a: [["A few days", 0], ["A few weeks or months", 1], ["They never quite get there", 2]],
+     gap: "New writers have to guess at your voice.",
+     link: ["../blog/how-to-brief-a-freelancer.html", "How to brief a freelancer or new hire on your voice"]},
+    {q: "How much editing does a typical draft need before it goes out?",
+     a: [["Light proofreading", 0], ["A pass on tone and wording", 1], ["A substantial rewrite", 2]],
+     gap: "Editing time is going into fixes a guide would prevent.",
+     link: ["../blog/hidden-cost-of-inconsistent-writing.html", "The hidden cost of inconsistent writing"]},
+    {q: "Does your team use AI tools to draft content?",
+     a: [["No", 0], ["Yes, with written instructions on our voice", 0], ["Yes, without any guidance", 2]],
+     gap: "AI drafts are being written without your voice to follow.",
+     link: ["../pricing/index.html", "The AI-ready edition of a style guide"]},
+    {q: "In the past year, has your organization had a rebrand, new leadership, a merger, or a wave of new staff?",
+     a: [["None of these", 0], ["One of these", 1], ["More than one", 2]],
+     gap: "Recent changes haven't made it into how you write.",
+     link: ["../blog/new-logo-words-havent-caught-up.html", "Your new logo is out. Your words haven't caught up."]}
+  ];
+  var BANDS = [
+    {max: 4, title: "Mostly consistent",
+     text: "Your team's writing is in good shape. A short written guide would protect that as you grow, especially when someone new starts writing for you.",
+     ctas: [["../free-template/index.html", "Get the free template", "btn-primary"]]},
+    {max: 10, title: "Starting to drift",
+     text: "Your writing is drifting in a few specific places. Writing down the decisions behind those gaps, once, will stop the same questions from coming back.",
+     ctas: [["../free-template/index.html", "Get the free template", "btn-primary"], ["../pricing/index.html", "Book a Voice Check", "btn-secondary"]]},
+    {max: 16, title: "Time to write it down",
+     text: "Your team is answering the same writing questions over and over, in different ways. A style guide built around how you actually communicate is the fix.",
+     ctas: [["../pricing/index.html", "Book a Voice Check", "btn-primary"], ["../free-template/index.html", "Get the free template", "btn-secondary"]]}
+  ];
+  var holder = document.getElementById("quiz-questions");
+  Q.forEach(function (item, i) {
+    var fs = document.createElement("fieldset");
+    fs.className = "quiz-q";
+    var lg = document.createElement("legend");
+    lg.textContent = (i + 1) + ". " + item.q;
+    fs.appendChild(lg);
+    item.a.forEach(function (opt, j) {
+      var id = "q" + i + "a" + j;
+      var lab = document.createElement("label");
+      lab.className = "quiz-opt";
+      lab.setAttribute("for", id);
+      var inp = document.createElement("input");
+      inp.type = "radio"; inp.name = "q" + i; inp.id = id; inp.value = j;
+      lab.appendChild(inp);
+      lab.appendChild(document.createTextNode(" " + opt[0]));
+      fs.appendChild(lab);
+    });
+    holder.appendChild(fs);
+  });
+  var form = document.getElementById("quiz-form");
+  var result = document.getElementById("quiz-result");
+  form.addEventListener("submit", function (e) {
+    e.preventDefault();
+    var total = 0, gaps = [], missing = false;
+    Q.forEach(function (item, i) {
+      var c = form.querySelector('input[name="q' + i + '"]:checked');
+      if (!c) { missing = true; return; }
+      var pts = item.a[+c.value][1];
+      total += pts;
+      if (pts === 2) gaps.push(item);
+    });
+    var err = document.getElementById("quiz-error");
+    if (missing) { err.hidden = false; return; }
+    err.hidden = true;
+    var band = BANDS.filter(function (b) { return total <= b.max; })[0];
+    document.getElementById("result-title").textContent = band.title;
+    document.getElementById("result-score").textContent = "Score: " + total + " out of 16";
+    document.getElementById("result-summary").textContent = band.text;
+    var g = document.getElementById("result-gaps");
+    g.innerHTML = "";
+    if (gaps.length) {
+      var h = document.createElement("h3"); h.textContent = "Where to start"; g.appendChild(h);
+      var ul = document.createElement("ul");
+      var seen = {};
+      gaps.forEach(function (item) {
+        var li = document.createElement("li");
+        li.appendChild(document.createTextNode(item.gap + " "));
+        if (!seen[item.link[0]]) {
+          var a = document.createElement("a"); a.href = item.link[0]; a.textContent = item.link[1];
+          li.appendChild(document.createTextNode("Read: ")); li.appendChild(a);
+          seen[item.link[0]] = true;
+        }
+        ul.appendChild(li);
+      });
+      g.appendChild(ul);
+    }
+    var c2 = document.getElementById("result-ctas");
+    c2.innerHTML = "";
+    band.ctas.forEach(function (x) {
+      var a = document.createElement("a"); a.href = x[0]; a.textContent = x[1]; a.className = "btn " + x[2];
+      c2.appendChild(a);
+    });
+    form.hidden = true;
+    result.hidden = false;
+    result.focus();
+    result.scrollIntoView({behavior: "smooth", block: "start"});
+    try {
+      if (window.gtag) window.gtag("event", "quiz_complete", {quiz_score: total, quiz_band: band.title});
+      if (window.dataLayer) window.dataLayer.push({event: "quiz_complete", quiz_score: total, quiz_band: band.title});
+    } catch (x) {}
+  });
+  document.getElementById("quiz-retake").addEventListener("click", function (e) {
+    e.preventDefault();
+    form.reset();
+    result.hidden = true;
+    form.hidden = false;
+    form.scrollIntoView({behavior: "smooth", block: "start"});
+  });
+})();
+</script>
+
+  <footer>
+    <div class="footer-meta">
+      <span>&copy; <span id="year"></span> Housestyle Co.</span>
+      <span class="footer-links"><a href="../about/index.html">About</a><a href="../free-template/index.html">Free template</a><a href="https://housestyleca.substack.com" target="_blank" rel="noopener">Newsletter</a></span>
+      <span>hello@housestyle.ca</span>
+    </div>
+  </footer>
+
+</div>
+<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
