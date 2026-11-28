@@ -3,6 +3,20 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-KDSK4P2324"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-KDSK4P2324');
+  // Report HubSpot form submissions as leads
+  window.addEventListener('message', function (e) {
+    if (e.data && e.data.type === 'hsFormCallback' && e.data.eventName === 'onFormSubmitted') {
+      gtag('event', 'generate_lead', { form_id: e.data.id, page_path: location.pathname });
+    }
+  });
+</script>
 
 <title>Does Your Organization Need a Style Guide? Take the Two-Minute Quiz—Housestyle Co.</title>
 <meta name="description" content="Eight questions, about two minutes: find out how far your team's writing has drifted and whether your organization needs a style guide.">
