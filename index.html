@@ -10,12 +10,6 @@
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
   gtag('config', 'G-KDSK4P2324');
-  // Report HubSpot form submissions as leads
-  window.addEventListener('message', function (e) {
-    if (e.data && e.data.type === 'hsFormCallback' && e.data.eventName === 'onFormSubmitted') {
-      gtag('event', 'generate_lead', { form_id: e.data.id, page_path: location.pathname });
-    }
-  });
 </script>
 
 <title>Housestyle Co.—Writing Style Guides for Growing Organizations</title>
@@ -227,7 +221,19 @@
     <h2 class="closing-line">Let's put it in writing.</h2>
     <p class="section-sub" style="margin-bottom:0;">Tell me a bit about your organization and what you're working with today.</p>
 
-    <div class="hs-form-wrap" id="hs-contact-form"></div>
+    <form class="site-form" data-hs-form="c9b7d177-c996-47ec-8a2b-8319d37bb933">
+      <div class="form-row">
+        <div class="form-field"><label for="contact-first">First name</label><input id="contact-first" name="firstname" autocomplete="given-name"></div>
+        <div class="form-field"><label for="contact-last">Last name</label><input id="contact-last" name="lastname" autocomplete="family-name"></div>
+      </div>
+      <div class="form-field"><label for="contact-email">Email <span class="req" aria-hidden="true">*</span></label><input id="contact-email" type="email" name="email" autocomplete="email" required></div>
+      <div class="form-field"><label for="contact-company">Company name</label><input id="contact-company" name="company" autocomplete="organization"></div>
+      <div class="form-field"><label for="contact-message">How can we help?</label><textarea id="contact-message" name="message" rows="4"></textarea></div>
+      <div class="form-trap" aria-hidden="true"><label for="contact-website">Leave this empty</label><input id="contact-website" name="website" tabindex="-1" autocomplete="off"></div>
+      <button type="submit" class="btn btn-primary">Send</button>
+      <p class="form-status" role="status" hidden></p>
+    </form>
+    <noscript><p class="form-status is-error">This form needs JavaScript. Email hello@housestyle.ca instead.</p></noscript>
   </section>
 
   </main>
@@ -241,18 +247,9 @@
   </footer>
 
 </div>
-<script charset="utf-8" src="https://js.hsforms.net/forms/embed/v2.js"></script>
 <script>
 document.getElementById('year').textContent = new Date().getFullYear();
-
-hbspt.forms.create({
-  region: 'na3',
-  portalId: '343915332',
-  formId: 'c9b7d177-c996-47ec-8a2b-8319d37bb933',
-  target: '#hs-contact-form',
-  css: '',
-  cssRequired: '',
-});
 </script>
+<script src="forms.js"></script>
 </body>
 </html>

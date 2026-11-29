@@ -152,23 +152,23 @@ footer{padding:0 0 60px;}
   .navlinks{flex-wrap:wrap;gap:8px 20px;}
 }
 
-/* ---- HubSpot embedded forms ---- */
-.hs-form-wrap{max-width:480px;margin-top:32px;}
-.hs-form-wrap form.hs-form{display:flex;flex-direction:column;gap:14px;margin:0;font-family:var(--font-body);}
-.hs-form-wrap fieldset{max-width:none !important;border:0;margin:0;padding:0;}
-.hs-form-wrap .hs-form-field{margin:0 0 14px;}
-.hs-form-wrap .hs-form-field>label,.hs-form-wrap label{display:block;font-family:var(--font-body);font-size:14px;color:var(--muted);margin-bottom:6px;}
-.hs-form-wrap .hs-form-required{color:var(--redline);margin-left:2px;}
-.hs-form-wrap .input{margin:0;}
-.hs-form-wrap input.hs-input,.hs-form-wrap textarea.hs-input{width:100% !important;box-sizing:border-box;font-family:var(--font-body);font-size:15px;padding:11px 12px;border:1px solid var(--ink-soft);border-radius:3px;background:var(--paper-2);color:var(--ink);}
-.hs-form-wrap textarea.hs-input{min-height:110px;resize:vertical;}
-.hs-form-wrap input.hs-input:focus,.hs-form-wrap textarea.hs-input:focus{outline:2px solid var(--redline);outline-offset:1px;}
-.hs-form-wrap .hs-error-msgs{list-style:none;margin:6px 0 0;padding:0;}
-.hs-form-wrap .hs-error-msg,.hs-form-wrap .hs-error-msgs label{color:var(--redline);font-family:var(--font-body);font-size:13px;text-transform:none;letter-spacing:0;}
-.hs-form-wrap input.hs-button{font-family:var(--font-body);font-size:15px;font-weight:500;padding:13px 22px;border-radius:3px;border:1px solid var(--ink);background:var(--ink);color:var(--paper);cursor:pointer;}
-.hs-form-wrap input.hs-button:hover{background:var(--ink-soft);}
-.hs-form-wrap .submitted-message{font-family:var(--font-display);font-size:20px;color:var(--stamp);}
-.hs-form-wrap .hs-richtext,.hs-form-wrap .legal-consent-container{font-size:13px;color:var(--muted);}
+/* ---- forms (site markup, sent to HubSpot by forms.js) ---- */
+.site-form{max-width:480px;margin-top:32px;display:flex;flex-direction:column;gap:16px;}
+.form-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;}
+.form-field{display:flex;flex-direction:column;gap:8px;min-width:0;}
+.form-field label{font-family:var(--font-body);font-size:14px;font-weight:500;color:var(--ink-soft);}
+.form-field .req{color:var(--redline);}
+.form-field input,.form-field textarea{font-family:var(--font-body);font-size:16px;padding:12px;border:1px solid var(--ink-soft);border-radius:3px;background:var(--paper-2);color:var(--ink);width:100%;}
+.form-field textarea{min-height:112px;resize:vertical;}
+.form-field input:hover,.form-field textarea:hover{border-color:var(--ink);}
+.form-field input:focus-visible,.form-field textarea:focus-visible{outline:2px solid var(--redline);outline-offset:1px;}
+.form-field input:user-invalid{border-color:var(--redline);}
+.site-form .btn{align-self:flex-start;margin-top:4px;}
+.site-form [hidden]{display:none !important;}
+.form-trap{position:absolute;left:-10000px;width:1px;height:1px;overflow:hidden;}
+.form-status{font-family:var(--font-display);font-size:20px;line-height:1.4;color:var(--stamp);margin:0;}
+.form-status.is-error{font-family:var(--font-body);font-size:15px;color:var(--redline);}
+@media(max-width:640px){.form-row{grid-template-columns:minmax(0,1fr);}}
 
 /* ---- pricing page ---- */
 .navlinks a[aria-current="page"]{color:var(--redline);}
@@ -208,7 +208,7 @@ footer{padding:0 0 60px;}
 .dialog-close:hover{color:var(--redline);}
 .dialog-title{font-family:var(--font-display);font-size:26px;font-weight:600;margin:0 0 8px;}
 .dialog-body{font-size:15px;line-height:1.6;color:var(--ink-soft);margin:0;}
-.form-dialog .hs-form-wrap{margin-top:24px;}
+.form-dialog .site-form{margin-top:24px;}
 
 .visually-hidden{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0;}
 .article-body h3{font-family:var(--font-display);font-size:20px;font-weight:600;color:var(--ink);margin:28px 0 10px;}

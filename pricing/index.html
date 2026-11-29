@@ -10,12 +10,6 @@
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
   gtag('config', 'G-KDSK4P2324');
-  // Report HubSpot form submissions as leads
-  window.addEventListener('message', function (e) {
-    if (e.data && e.data.type === 'hsFormCallback' && e.data.eventName === 'onFormSubmitted') {
-      gtag('event', 'generate_lead', { form_id: e.data.id, page_path: location.pathname });
-    }
-  });
 </script>
 <title>Pricing—Housestyle Co.</title>
 <meta name="description" content="Starting prices for Housestyle Co. style guides: a Voice Check, Foundations, Overhaul, and Voice Partner, in Canadian dollars plus HST.">
@@ -246,36 +240,32 @@
   <p class="template-cta-label">Start here</p>
   <h2 class="dialog-title" id="voice-check-title">Book a Voice Check</h2>
   <p class="dialog-body">Tell me a bit about your organization, and I'll be in touch to set up the call.</p>
-  <div class="hs-form-wrap" id="hs-voice-check-form"></div>
+  <form class="site-form" data-hs-form="2a998662-f954-4d95-bf61-6f04a4cb6fa0" data-success="Thanks. Your note is in, and I’ll be in touch to set up the call.">
+      <div class="form-row">
+        <div class="form-field"><label for="vc-first">First name</label><input id="vc-first" name="firstname" autocomplete="given-name"></div>
+        <div class="form-field"><label for="vc-last">Last name</label><input id="vc-last" name="lastname" autocomplete="family-name"></div>
+      </div>
+      <div class="form-field"><label for="vc-email">Email <span class="req" aria-hidden="true">*</span></label><input id="vc-email" type="email" name="email" autocomplete="email" required></div>
+      <div class="form-field"><label for="vc-company">Company name <span class="req" aria-hidden="true">*</span></label><input id="vc-company" name="company" autocomplete="organization" required></div>
+      <div class="form-field"><label for="vc-message">Tell us a little bit about your writing.</label><textarea id="vc-message" name="message" rows="4"></textarea></div>
+      <div class="form-trap" aria-hidden="true"><label for="vc-website">Leave this empty</label><input id="vc-website" name="website" tabindex="-1" autocomplete="off"></div>
+      <button type="submit" class="btn btn-primary">Send</button>
+      <p class="form-status" role="status" hidden></p>
+    </form>
+    <noscript><p class="form-status is-error">This form needs JavaScript. Email hello@housestyle.ca instead.</p></noscript>
 </dialog>
 
-<script charset="utf-8" src="https://js.hsforms.net/forms/embed/v2.js"></script>
 <script>
 document.getElementById('year').textContent = new Date().getFullYear();
 
 (function(){
   var dialog = document.getElementById('voice-check-dialog');
-  var formMade = false;
-
-  function makeForm(){
-    if (formMade || !window.hbspt) return;
-    formMade = true;
-    hbspt.forms.create({
-      region: 'na3',
-      portalId: '343915332',
-      formId: '2a998662-f954-4d95-bf61-6f04a4cb6fa0',
-      target: '#hs-voice-check-form',
-      css: '',
-      cssRequired: '',
-    });
-  }
 
   document.querySelectorAll('[data-open-voice-check]').forEach(function(link){
     link.addEventListener('click', function(event){
-      // Without dialog support or the HubSpot script, fall back to the contact form.
-      if (!dialog.showModal || !window.hbspt) return;
+      // Without dialog support, fall back to the contact form.
+      if (!dialog.showModal) return;
       event.preventDefault();
-      makeForm();
       dialog.showModal();
     });
   });
@@ -287,5 +277,6 @@ document.getElementById('year').textContent = new Date().getFullYear();
   });
 })();
 </script>
+<script src="../forms.js"></script>
 </body>
 </html>

@@ -10,12 +10,6 @@
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
   gtag('config', 'G-KDSK4P2324');
-  // Report HubSpot form submissions as leads
-  window.addEventListener('message', function (e) {
-    if (e.data && e.data.type === 'hsFormCallback' && e.data.eventName === 'onFormSubmitted') {
-      gtag('event', 'generate_lead', { form_id: e.data.id, page_path: location.pathname });
-    }
-  });
 </script>
 
 <title>Free Style Guide Starter Template—Housestyle Co.</title>
@@ -75,7 +69,18 @@
     </ul>
   </div>
 
-  <div class="hs-form-wrap" id="hs-template-form"></div>
+  <form class="site-form" data-hs-form="779cf74d-d111-4294-a57d-38f63f5cb874" data-redirect="Housestyle-Co-Style-Guide-Starter-Template.pdf">
+      <div class="form-row">
+        <div class="form-field"><label for="tpl-first">First name</label><input id="tpl-first" name="firstname" autocomplete="given-name"></div>
+        <div class="form-field"><label for="tpl-last">Last name</label><input id="tpl-last" name="lastname" autocomplete="family-name"></div>
+      </div>
+      <div class="form-field"><label for="tpl-email">Email <span class="req" aria-hidden="true">*</span></label><input id="tpl-email" type="email" name="email" autocomplete="email" required></div>
+      <div class="form-field"><label for="tpl-company">Company name</label><input id="tpl-company" name="company" autocomplete="organization"></div>
+      <div class="form-trap" aria-hidden="true"><label for="tpl-website">Leave this empty</label><input id="tpl-website" name="website" tabindex="-1" autocomplete="off"></div>
+      <button type="submit" class="btn btn-primary">Get the template</button>
+      <p class="form-status" role="status" hidden></p>
+    </form>
+    <noscript><p class="form-status is-error">This form needs JavaScript. Email hello@housestyle.ca instead.</p></noscript>
 
   <p class="gate-note">No spam—just the template, and occasionally a note when something like this is worth sharing. Unsubscribe anytime.</p>
 
@@ -88,31 +93,10 @@
   </footer>
 
 </div>
-<script charset="utf-8" src="https://js.hsforms.net/forms/embed/v2.js"></script>
 <script>
 document.getElementById('year').textContent = new Date().getFullYear();
 
-var templateUrl = new URL('Housestyle-Co-Style-Guide-Starter-Template.pdf', window.location.href).href;
-var redirected = false;
-
-// HubSpot draws the form inside an iframe and tells this page about
-// submissions with a window message, so listen for that rather than relying
-// on a callback passed to the embed.
-window.addEventListener('message', function(event){
-  var d = event.data;
-  if (!d || redirected) return;
-  if (d.type === 'hsFormCallback' && d.eventName === 'onFormSubmitted') {
-    redirected = true;
-    window.location.href = templateUrl;
-  }
-});
-
-hbspt.forms.create({
-  region: 'na3',
-  portalId: '343915332',
-  formId: '779cf74d-d111-4294-a57d-38f63f5cb874',
-  target: '#hs-template-form',
-});
 </script>
+<script src="../forms.js"></script>
 </body>
 </html>
