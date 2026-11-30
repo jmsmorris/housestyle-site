@@ -6,7 +6,14 @@
   <atom:link href="https://housestyle.ca/blog/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Style guides, brand voice and consistent writing for nonprofits and sport organizations.</description>
   <language>en-ca</language>
-  <lastBuildDate>Mon, 16 Nov 2026 12:00:00 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 30 Nov 2026 12:00:00 +0000</lastBuildDate>
+  <item>
+    <title>My Style Guide Runs Almost 90 Pages. The AI Checker Still Got It Wrong.</title>
+    <link>https://housestyle.ca/blog/ai-style-checker-90-page-guide.html</link>
+    <guid isPermaLink="true">https://housestyle.ca/blog/ai-style-checker-90-page-guide.html</guid>
+    <pubDate>Mon, 30 Nov 2026 12:00:00 +0000</pubDate>
+    <description>I built an AI agent to check writing against an almost 90-page style guide. What version one got wrong, and the four changes that fixed it.</description>
+  </item>
   <item>
     <title>Your New Logo Is Out. Your Words Haven't Caught Up.</title>
     <link>https://housestyle.ca/blog/new-logo-words-havent-caught-up.html</link>

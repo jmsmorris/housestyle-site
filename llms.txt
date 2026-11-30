@@ -32,6 +32,7 @@ A style guide here covers voice and tone, organization-specific terminology, and
 - [How to brief a freelancer or new hire on your organization's voice](https://housestyle.ca/blog/how-to-brief-a-freelancer.html)
 - [A nonprofit's guide to sounding like one organization, not five writers](https://housestyle.ca/blog/sounding-like-one-organization.html)
 - [Your new logo is out. Your words haven't caught up.](https://housestyle.ca/blog/new-logo-words-havent-caught-up.html)
+- [My style guide runs almost 90 pages. The AI checker still got it wrong.](https://housestyle.ca/blog/ai-style-checker-90-page-guide.html)
 
 ## Optional
 
