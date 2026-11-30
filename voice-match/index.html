@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-KDSK4P2324"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-KDSK4P2324');
+</script>
+
+<title>Which Sounds Like You? Find Your Organization’s Voice in Two Minutes—Housestyle Co.</title>
+<meta name="description" content="Pick between two versions of the same message eight times and get your organization's voice profile: formal or conversational, reserved or warm, detailed or plain, serious or playful.">
+<meta name="robots" content="index, follow">
+<meta name="author" content="Jacob Morris">
+<link rel="canonical" href="https://housestyle.ca/voice-match/">
+
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://housestyle.ca/voice-match/">
+<meta property="og:site_name" content="Housestyle Co.">
+<meta property="og:title" content="Which sounds like you? Find your organization's voice in two minutes">
+<meta property="og:description" content="Pick between two versions of the same message eight times and get your organization's voice profile.">
+<meta property="og:image" content="https://housestyle.ca/og-image.png">
+<meta property="og:locale" content="en_CA">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Which sounds like you? Find your organization's voice in two minutes">
+<meta name="twitter:description" content="Pick between two versions of the same message eight times and get your organization's voice profile.">
+<meta name="twitter:image" content="https://housestyle.ca/og-image.png">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="../style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 fill=%22%23EDE4C8%22/><rect x=%2222%22 y=%2222%22 width=%2256%22 height=%2256%22 fill=%22none%22 stroke=%22%23B8402C%22 stroke-width=%228%22/></svg>">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "name": "Voice match",
+      "url": "https://housestyle.ca/voice-match/",
+      "description": "Pick between two versions of the same message eight times and get your organization's voice profile.",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Any",
+      "browserRequirements": "Requires JavaScript",
+      "isAccessibleForFree": true,
+      "offers": {"@type": "Offer", "price": "0", "priceCurrency": "CAD"},
+      "creator": {"@type": "Organization", "name": "Housestyle Co.", "url": "https://housestyle.ca/"}
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://housestyle.ca/"},
+        {"@type": "ListItem", "position": 2, "name": "Tools", "item": "https://housestyle.ca/tools/"},
+        {"@type": "ListItem", "position": 3, "name": "Voice match", "item": "https://housestyle.ca/voice-match/"}
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<div class="wrap">
+
+  <nav class="nav" aria-label="Primary">
+    <a class="wordmark" href="../index.html">Housestyle Co<span>.</span></a>
+    <div class="navlinks">
+      <a href="../index.html#services">Services</a>
+      <a href="../pricing/index.html">Pricing</a>
+      <a href="../blog/index.html">Blog</a>
+      <a href="../tools/index.html">Tools</a>
+      <a class="nav-cta" href="../index.html#contact">Contact</a>
+    </div>
+  </nav>
+
+  <header class="article-header">
+    <h1 class="article-title">Which sounds like you?</h1>
+    <p class="article-meta">Voice match, about two minutes</p>
+  </header>
+
+  <main>
+  <article class="article-body">
+    <p>Here are eight messages an organization might send, each written two ways. Pick the one that sounds more like you, or more like how you want to sound. There are no wrong answers. At the end you get a voice profile you can share with your team.</p>
+
+    <section id="vm-round" class="tool-panel" aria-live="polite">
+      <p class="vm-progress" id="vm-progress"></p>
+      <p class="vm-prompt" id="vm-prompt" tabindex="-1"></p>
+      <div class="vm-pair" id="vm-pair"></div>
+      <div class="tool-actions"><button type="button" class="link-btn" id="vm-back" hidden>Go back one</button></div>
+      <noscript><p class="tool-hint">Voice match needs JavaScript switched on.</p></noscript>
+    </section>
+
+    <section id="vm-result" class="tool-panel" hidden tabindex="-1" aria-labelledby="vm-result-title">
+      <h2 id="vm-result-title">Your voice profile</h2>
+      <p id="vm-summary"></p>
+      <div id="vm-axes"></div>
+      <h3>Write it down</h3>
+      <ul id="vm-rules"></ul>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="../style-sheet-builder/index.html">Build your style sheet</a>
+        <button type="button" class="btn btn-secondary" id="vm-copy">Copy the profile</button>
+      </div>
+      <p class="tool-hint" id="vm-copied" role="status"></p>
+      <p class="quiz-retake"><button type="button" class="link-btn" id="vm-retake">Start again</button></p>
+    </section>
+
+    <h2>Try it with your team</h2>
+    <p>Send this page to three or four people who write for your organization and compare profiles. Where everyone lands on the same side, you have a voice. Where people split, that’s where your writing drifts, and it’s the first thing a style guide should settle.</p>
+    <p>If the splits are wide, a <a href="../pricing/index.html">Voice Check</a> looks at real samples of your writing and tells you where it drifts and what to decide first.</p>
+  </article>
+  </main>
+
+<script>
+(function () {
+  var AXES = [
+    { id: 'formal', a: 'Formal', b: 'Conversational',
+      ruleA: 'Write out full forms (we are, you will) and keep a professional distance.',
+      ruleB: 'Use contractions (we’re, you’ll) and speak to the reader directly.' },
+    { id: 'warmth', a: 'Reserved', b: 'Warm',
+      ruleA: 'Lead with the facts and keep thanks and praise brief.',
+      ruleB: 'Thank people for what their help did, not just for helping.' },
+    { id: 'detail', a: 'Detailed', b: 'Plain',
+      ruleA: 'Give the full context and the official names of programs and policies.',
+      ruleB: 'Say what happens in everyday words, and cut the adjectives.' },
+    { id: 'tone', a: 'Serious', b: 'Playful',
+      ruleA: 'Leave jokes out and let the facts carry the energy.',
+      ruleB: 'A little humour is welcome, about once per piece.' }
+  ];
+  // Each round: axis index, what the message is, the A-side version, the B-side version.
+  var ROUNDS = [
+    [0, 'Reminding members about the annual meeting',
+      'The Annual General Meeting will be held on Thursday, March 12, at 7 p.m. All members are encouraged to attend.',
+      'Our annual meeting is Thursday, March 12, at 7 p.m. Come along, we’d love to see you there.'],
+    [1, 'Thanking a donor',
+      'Thank you for your donation of $50. Your tax receipt is attached.',
+      'Thank you for your $50 gift. You’ve just paid for a week of swim lessons for a kid, and we’re grateful.'],
+    [2, 'Describing a program',
+      'Our after-school program offers structured, coach-led sessions in a supportive environment that builds physical literacy, confidence and teamwork.',
+      'Kids play sports after school with a coach. They get fitter, braver and better at working together.'],
+    [3, 'Posting a game result',
+      'The U14 team won the provincial final 3–1 on Sunday. Congratulations to the players and coaches.',
+      'Provincial champs! Our U14s took the final 3–1 on Sunday, and the bus ride home was loud.'],
+    [0, 'Saying registration is closing',
+      'Please note that registration for the spring season closes on April 1.',
+      'Heads up: spring registration closes April 1, so grab your spot now.'],
+    [1, 'Welcoming a new volunteer',
+      'Welcome to the volunteer team. Your orientation details are below.',
+      'Welcome aboard! We’re so glad you’re here. Your orientation details are below.'],
+    [2, 'Announcing a policy change',
+      'Following a comprehensive review, the Board of Directors has approved revisions to the Code of Conduct, which take effect on September 1.',
+      'We’ve updated the Code of Conduct. The changes start September 1.'],
+    [3, 'Asking for donations',
+      'Our spring campaign aims to raise $20,000 for new equipment. Every donation helps.',
+      'Our goal: $20,000 for new equipment, because these goalie pads have seen things. Every donation helps.']
+  ];
+
+  var picks = [], order = [];
+  var roundBox = document.getElementById('vm-round');
+  var resultBox = document.getElementById('vm-result');
+  var progress = document.getElementById('vm-progress');
+  var prompt = document.getElementById('vm-prompt');
+  var pair = document.getElementById('vm-pair');
+  var back = document.getElementById('vm-back');
+
+  function shuffleSides() { order = ROUNDS.map(function () { return Math.random() < 0.5; }); }
+
+  function show(focus) {
+    var i = picks.length;
+    if (i === ROUNDS.length) return finish();
+    var r = ROUNDS[i];
+    progress.textContent = (i + 1) + ' of ' + ROUNDS.length + ': ' + r[1];
+    prompt.textContent = 'Which sounds more like you?';
+    pair.innerHTML = '';
+    var sides = order[i] ? ['b', 'a'] : ['a', 'b'];
+    sides.forEach(function (side) {
+      var btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = 'vm-choice';
+      btn.textContent = side === 'a' ? r[2] : r[3];
+      btn.addEventListener('click', function () { picks.push(side); show(true); });
+      pair.appendChild(btn);
+    });
+    back.hidden = i === 0;
+    if (focus) prompt.focus();
+  }
+
+  function scores() {
+    var s = AXES.map(function () { return 0; });
+    picks.forEach(function (p, i) { s[ROUNDS[i][0]] += p === 'b' ? 1 : -1; });
+    return s;
+  }
+
+  function profileText(s) {
+    var lines = AXES.map(function (ax, i) {
+      return ax.a + ' / ' + ax.b + ': ' + (s[i] < 0 ? ax.a : s[i] > 0 ? ax.b : 'split');
+    });
+    return 'Our voice profile (Housestyle Co. voice match)\n' + lines.join('\n') + '\nhttps://housestyle.ca/voice-match/';
+  }
+
+  function joinList(list) {
+    if (list.length < 2) return list[0] || '';
+    return list.slice(0, -1).join(', ') + (list.length > 2 ? ', and ' : ' and ') + list[list.length - 1];
+  }
+
+  function finish() {
+    var s = scores();
+    var settled = [], split = [];
+    AXES.forEach(function (ax, i) { (s[i] === 0 ? split : settled).push(i); });
+
+    var summary = document.getElementById('vm-summary');
+    var named = settled.map(function (i) { return (s[i] < 0 ? AXES[i].a : AXES[i].b).toLowerCase(); });
+    var text = named.length ? 'You sound ' + joinList(named) + '.' : '';
+    if (split.length) {
+      text += (text ? ' ' : '') + 'You went both ways on ' + joinList(split.map(function (i) { return AXES[i].a.toLowerCase() + ' or ' + AXES[i].b.toLowerCase(); })) +
+        '. On a team, that’s usually where writing drifts apart, so it’s the first thing to decide.';
+    }
+    summary.textContent = text;
+
+    var axesBox = document.getElementById('vm-axes');
+    axesBox.innerHTML = '';
+    AXES.forEach(function (ax, i) {
+      var d = document.createElement('div');
+      d.className = 'vm-axis';
+      var name = document.createElement('p');
+      name.className = 'vm-axis-name';
+      name.textContent = s[i] < 0 ? ax.a : s[i] > 0 ? ax.b : 'Split: decide this one';
+      var scale = document.createElement('div');
+      scale.className = 'vm-scale';
+      scale.setAttribute('aria-hidden', 'true');
+      var left = document.createElement('span'); left.textContent = ax.a;
+      var track = document.createElement('span'); track.className = 'vm-track';
+      var dot = document.createElement('span'); dot.className = 'vm-dot';
+      dot.style.left = ((s[i] + 2) / 4 * 100) + '%';
+      track.appendChild(dot);
+      var right = document.createElement('span'); right.textContent = ax.b;
+      scale.appendChild(left); scale.appendChild(track); scale.appendChild(right);
+      d.appendChild(name); d.appendChild(scale);
+      axesBox.appendChild(d);
+    });
+
+    var rules = document.getElementById('vm-rules');
+    rules.innerHTML = '';
+    AXES.forEach(function (ax, i) {
+      var li = document.createElement('li');
+      li.textContent = s[i] < 0 ? ax.ruleA : s[i] > 0 ? ax.ruleB
+        : 'Pick one. ' + ax.ruleA + ' Or: ' + ax.ruleB.charAt(0).toLowerCase() + ax.ruleB.slice(1);
+      rules.appendChild(li);
+    });
+
+    roundBox.hidden = true;
+    resultBox.hidden = false;
+    resultBox.focus();
+    resultBox.scrollIntoView({ block: 'start' });
+    try {
+      if (window.gtag) window.gtag('event', 'voice_match_complete', { voice_profile: AXES.map(function (ax, i) { return s[i] < 0 ? ax.a : s[i] > 0 ? ax.b : 'split'; }).join('/') });
+    } catch (x) {}
+  }
+
+  back.addEventListener('click', function () { picks.pop(); show(true); });
+  document.getElementById('vm-retake').addEventListener('click', function () {
+    picks = []; shuffleSides();
+    document.getElementById('vm-copied').textContent = '';
+    resultBox.hidden = true; roundBox.hidden = false; show(true);
+  });
+  document.getElementById('vm-copy').addEventListener('click', function () {
+    var msg = document.getElementById('vm-copied');
+    var t = profileText(scores());
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(t).then(function () { msg.textContent = 'Copied. Paste it into an email or chat to your team.'; },
+        function () { msg.textContent = 'Your browser blocked copying. Select the profile above and copy it by hand.'; });
+    } else {
+      msg.textContent = 'Your browser blocked copying. Select the profile above and copy it by hand.';
+    }
+  });
+
+  shuffleSides();
+  show(false);
+})();
+</script>
+
+  <footer>
+    <div class="footer-meta">
+      <span>&copy; <span id="year"></span> Housestyle Co.</span>
+      <span class="footer-links"><a href="../about/index.html">About</a><a href="../free-template/index.html">Free template</a><a href="https://housestyleca.substack.com" target="_blank" rel="noopener">Newsletter</a></span>
+      <span>hello@housestyle.ca</span>
+    </div>
+  </footer>
+
+</div>
+<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>

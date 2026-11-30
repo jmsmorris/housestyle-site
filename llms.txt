@@ -1,0 +1,39 @@
+# Housestyle Co.
+
+> Housestyle Co. builds and maintains custom writing style guides for growing organizations, with a specialty in nonprofits and sport organizations. It is run by Jacob Morris, who has more than ten years in sport and nonprofit communications. Based in Canada; works in English.
+
+A style guide here covers voice and tone, organization-specific terminology, and formatting rules, so that everyone who writes for an organization (staff, volunteers, freelancers and AI tools) sounds like the same organization. Contact: hello@housestyle.ca.
+
+## Services and prices (CAD, starting prices)
+
+- [Voice Check](https://housestyle.ca/pricing/): from C$950. A one-hour call and a short findings memo.
+- [Foundations](https://housestyle.ca/pricing/): from C$3,500. Content audit, stakeholder interviews and a first-version style guide.
+- [Overhaul](https://housestyle.ca/pricing/): from C$3,000. Gap analysis and a revised edition of an existing style guide.
+- [Voice Partner](https://housestyle.ca/pricing/): from C$650 per month. Ongoing style guide maintenance and support; six-month minimum.
+- Add-ons: an AI-ready edition (from C$900), a review and approval flow (from C$950), and team training (from C$650 per session).
+
+## Free tools
+
+- [Style guide quiz](https://housestyle.ca/quiz/): eight questions on whether an organization needs a style guide, with a score and where to start.
+- [Voice checker](https://housestyle.ca/voice-checker/): paste a paragraph to see sentence length, reading level, passive voice, jargon and mixed spelling. Runs in the browser.
+- [Voice match](https://housestyle.ca/voice-match/): pick between two versions of the same message eight times to get a voice profile.
+- [Style sheet builder](https://housestyle.ca/style-sheet-builder/): answer a few questions (spelling, Oxford comma, numbers, dates) and download a one-page style sheet.
+- [Style guide starter template](https://housestyle.ca/free-template/): a fill-in-the-blank first draft of a style guide.
+
+## Blog
+
+- [Why does my organization need a style guide?](https://housestyle.ca/blog/why-your-organization-needs-a-style-guide.html)
+- [What actually goes into a style guide (beyond grammar)](https://housestyle.ca/blog/what-goes-into-a-style-guide.html)
+- [Seven signs your organization has outgrown its "unwritten" style rules](https://housestyle.ca/blog/signs-youve-outgrown-unwritten-style-rules.html)
+- [How to roll out a new style guide without anyone ignoring it](https://housestyle.ca/blog/how-to-roll-out-a-style-guide.html)
+- [The hidden cost of inconsistent writing for nonprofits and sport organizations](https://housestyle.ca/blog/hidden-cost-of-inconsistent-writing.html)
+- [Style guide, brand voice guidelines, editorial standards: what's the difference?](https://housestyle.ca/blog/style-guide-brand-voice-glossary.html)
+- [Why does everyone on my team write differently?](https://housestyle.ca/blog/why-everyone-writes-differently.html)
+- [How to brief a freelancer or new hire on your organization's voice](https://housestyle.ca/blog/how-to-brief-a-freelancer.html)
+- [A nonprofit's guide to sounding like one organization, not five writers](https://housestyle.ca/blog/sounding-like-one-organization.html)
+- [Your new logo is out. Your words haven't caught up.](https://housestyle.ca/blog/new-logo-words-havent-caught-up.html)
+
+## Optional
+
+- [About Jacob Morris](https://housestyle.ca/about/)
+- [Blog RSS feed](https://housestyle.ca/blog/feed.xml)

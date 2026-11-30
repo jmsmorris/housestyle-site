@@ -59,6 +59,8 @@
           if (typeof gtag === 'function') {
             gtag('event', 'generate_lead', { form_id: form.dataset.hsForm, page_path: location.pathname });
           }
+          // Lets a page act on a successful send (the style sheet builder starts its download).
+          form.dispatchEvent(new CustomEvent('hsform:sent', { bubbles: true }));
           if (form.dataset.redirect) {
             window.location.href = new URL(form.dataset.redirect, window.location.href).href;
             return;

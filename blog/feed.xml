@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>Housestyle Co. blog</title>
+  <link>https://housestyle.ca/blog/</link>
+  <atom:link href="https://housestyle.ca/blog/feed.xml" rel="self" type="application/rss+xml"/>
+  <description>Style guides, brand voice and consistent writing for nonprofits and sport organizations.</description>
+  <language>en-ca</language>
+  <lastBuildDate>Mon, 16 Nov 2026 12:00:00 +0000</lastBuildDate>
+  <item>
+    <title>Your New Logo Is Out. Your Words Haven't Caught Up.</title>
+    <link>https://housestyle.ca/blog/new-logo-words-havent-caught-up.html</link>
+    <guid isPermaLink="true">https://housestyle.ca/blog/new-logo-words-havent-caught-up.html</guid>
+    <pubDate>Mon, 16 Nov 2026 12:00:00 +0000</pubDate>
+    <description>A new logo is only part of a rebrand. Here is what to settle so your organization's writing keeps up with its new look.</description>
+  </item>
+  <item>
+    <title>A Nonprofit's Guide to Sounding Like One Organization, Not Five Writers</title>
+    <link>https://housestyle.ca/blog/sounding-like-one-organization.html</link>
+    <guid isPermaLink="true">https://housestyle.ca/blog/sounding-like-one-organization.html</guid>
+    <pubDate>Mon, 02 Nov 2026 12:00:00 +0000</pubDate>
+    <description>Nonprofits have a specific version of the inconsistent-writing problem—donor trust, program naming, and volunteer writers. Here's what fixes it.</description>
+  </item>
+  <item>
+    <title>How to Brief a Freelancer or New Hire on Your Organization's Voice</title>
+    <link>https://housestyle.ca/blog/how-to-brief-a-freelancer.html</link>
+    <guid isPermaLink="true">https://housestyle.ca/blog/how-to-brief-a-freelancer.html</guid>
+    <pubDate>Mon, 26 Oct 2026 12:00:00 +0000</pubDate>
+    <description>Six things an effective voice briefing covers, so a freelancer or new hire's first draft actually sounds like your organization.</description>
+  </item>
+  <item>
+    <title>Why Does Everyone on My Team Write Differently?</title>
+    <link>https://housestyle.ca/blog/why-everyone-writes-differently.html</link>
+    <guid isPermaLink="true">https://housestyle.ca/blog/why-everyone-writes-differently.html</guid>
+    <pubDate>Mon, 19 Oct 2026 12:00:00 +0000</pubDate>
+    <description>If your newsletter, social posts, and grant applications all sound like different people wrote them, here's why—and what actually fixes it.</description>
+  </item>
+  <item>
+    <title>Style Guide, Brand Voice Guidelines, Editorial Standards: What's the Difference?</title>
+    <link>https://housestyle.ca/blog/style-guide-brand-voice-glossary.html</link>
+    <guid isPermaLink="true">https://housestyle.ca/blog/style-guide-brand-voice-glossary.html</guid>
+    <pubDate>Mon, 12 Oct 2026 12:00:00 +0000</pubDate>
+    <description>Style guide, brand voice guidelines, tone of voice document, editorial guidelines—what's the difference, and which one do you actually need?</description>
+  </item>
+  <item>
+    <title>The Hidden Cost of Inconsistent Writing for Nonprofits and Sport Organizations</title>
+    <link>https://housestyle.ca/blog/hidden-cost-of-inconsistent-writing.html</link>
+    <guid isPermaLink="true">https://housestyle.ca/blog/hidden-cost-of-inconsistent-writing.html</guid>
+    <pubDate>Mon, 05 Oct 2026 12:00:00 +0000</pubDate>
+    <description>Inconsistent writing never shows up as a budget line, which is exactly why it's expensive. Here's where the hidden cost actually lands.</description>
+  </item>
+  <item>
+    <title>How to Roll Out a New Style Guide Without Anyone Ignoring It</title>
+    <link>https://housestyle.ca/blog/how-to-roll-out-a-style-guide.html</link>
+    <guid isPermaLink="true">https://housestyle.ca/blog/how-to-roll-out-a-style-guide.html</guid>
+    <pubDate>Mon, 28 Sep 2026 12:00:00 +0000</pubDate>
+    <description>Building a style guide is the easy part. Here's how to roll one out so your team actually uses it, instead of letting it collect dust in a shared drive.</description>
+  </item>
+  <item>
+    <title>Seven Signs Your Organization Has Outgrown Its "Unwritten" Style Rules</title>
+    <link>https://housestyle.ca/blog/signs-youve-outgrown-unwritten-style-rules.html</link>
+    <guid isPermaLink="true">https://housestyle.ca/blog/signs-youve-outgrown-unwritten-style-rules.html</guid>
+    <pubDate>Mon, 21 Sep 2026 12:00:00 +0000</pubDate>
+    <description>Seven signs your organization has outgrown informal, word-of-mouth writing style—and it's time to write the rules down.</description>
+  </item>
+  <item>
+    <title>What Actually Goes Into a Style Guide (Beyond Grammar)</title>
+    <link>https://housestyle.ca/blog/what-goes-into-a-style-guide.html</link>
+    <guid isPermaLink="true">https://housestyle.ca/blog/what-goes-into-a-style-guide.html</guid>
+    <pubDate>Mon, 14 Sep 2026 12:00:00 +0000</pubDate>
+    <description>A style guide is more than grammar rules. Here's everything that actually belongs in one, from voice and tone to organization-specific terminology.</description>
+  </item>
+  <item>
+    <title>Why Does My Organization Need a Style Guide?</title>
+    <link>https://housestyle.ca/blog/why-your-organization-needs-a-style-guide.html</link>
+    <guid isPermaLink="true">https://housestyle.ca/blog/why-your-organization-needs-a-style-guide.html</guid>
+    <pubDate>Mon, 07 Sep 2026 12:00:00 +0000</pubDate>
+    <description>Inconsistent writing quietly signals disorganization to donors and members. Here's why organizations need a written style guide.</description>
+  </item>
+</channel>
+</rss>

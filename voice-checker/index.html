@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-KDSK4P2324"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-KDSK4P2324');
+</script>
+
+<title>Free Voice Checker: Check Sentence Length, Reading Level and Jargon—Housestyle Co.</title>
+<meta name="description" content="Paste a paragraph and see its reading level, long sentences, passive voice, jargon and mixed Canadian and US spelling. Free, and your text stays in your browser.">
+<meta name="robots" content="index, follow">
+<meta name="author" content="Jacob Morris">
+<link rel="canonical" href="https://housestyle.ca/voice-checker/">
+
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://housestyle.ca/voice-checker/">
+<meta property="og:site_name" content="Housestyle Co.">
+<meta property="og:title" content="Free voice checker: how does your writing read?">
+<meta property="og:description" content="Paste a paragraph and see its reading level, long sentences, passive voice, jargon and mixed spelling. Your text stays in your browser.">
+<meta property="og:image" content="https://housestyle.ca/og-image.png">
+<meta property="og:locale" content="en_CA">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Free voice checker: how does your writing read?">
+<meta name="twitter:description" content="Paste a paragraph and see its reading level, long sentences, passive voice, jargon and mixed spelling. Your text stays in your browser.">
+<meta name="twitter:image" content="https://housestyle.ca/og-image.png">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="../style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 fill=%22%23EDE4C8%22/><rect x=%2222%22 y=%2222%22 width=%2256%22 height=%2256%22 fill=%22none%22 stroke=%22%23B8402C%22 stroke-width=%228%22/></svg>">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "name": "Voice checker",
+      "url": "https://housestyle.ca/voice-checker/",
+      "description": "Paste a paragraph and see its reading level, long sentences, passive voice, jargon and mixed Canadian and US spelling.",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Any",
+      "browserRequirements": "Requires JavaScript",
+      "isAccessibleForFree": true,
+      "offers": {"@type": "Offer", "price": "0", "priceCurrency": "CAD"},
+      "creator": {"@type": "Organization", "name": "Housestyle Co.", "url": "https://housestyle.ca/"}
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://housestyle.ca/"},
+        {"@type": "ListItem", "position": 2, "name": "Tools", "item": "https://housestyle.ca/tools/"},
+        {"@type": "ListItem", "position": 3, "name": "Voice checker", "item": "https://housestyle.ca/voice-checker/"}
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<div class="wrap">
+
+  <nav class="nav" aria-label="Primary">
+    <a class="wordmark" href="../index.html">Housestyle Co<span>.</span></a>
+    <div class="navlinks">
+      <a href="../index.html#services">Services</a>
+      <a href="../pricing/index.html">Pricing</a>
+      <a href="../blog/index.html">Blog</a>
+      <a href="../tools/index.html">Tools</a>
+      <a class="nav-cta" href="../index.html#contact">Contact</a>
+    </div>
+  </nav>
+
+  <header class="article-header">
+    <h1 class="article-title">How does your writing read?</h1>
+    <p class="article-meta">Free voice checker</p>
+  </header>
+
+  <main>
+  <article class="article-body">
+    <p>Paste a paragraph from a newsletter, a grant application or a social post. The checker marks long sentences, possible passive voice, jargon and mixed Canadian and US spelling as you type. Your text stays in your browser.</p>
+
+    <div class="tool-field">
+      <label for="vc-input">Your text</label>
+      <textarea id="vc-input" spellcheck="false" maxlength="20000" placeholder="Paste a paragraph or two here."></textarea>
+    </div>
+    <div class="tool-actions">
+      <button type="button" class="link-btn" id="vc-sample">Try a sample paragraph</button>
+      <button type="button" class="link-btn" id="vc-clear" hidden>Clear</button>
+    </div>
+    <noscript><p class="tool-hint">The checker needs JavaScript switched on.</p></noscript>
+
+    <section id="vc-result" class="tool-panel" hidden aria-live="polite" aria-labelledby="vc-result-title">
+      <h2 id="vc-result-title">What the checker found</h2>
+      <div class="vc-stats">
+        <div><p class="vc-stat-num" id="vc-words">0</p><p class="vc-stat-label">Words</p></div>
+        <div><p class="vc-stat-num" id="vc-sentences">0</p><p class="vc-stat-label">Sentences</p></div>
+        <div><p class="vc-stat-num" id="vc-avg">0</p><p class="vc-stat-label">Words per sentence</p></div>
+        <div><p class="vc-stat-num" id="vc-grade">0</p><p class="vc-stat-label">Reading grade</p></div>
+      </div>
+      <p class="vc-legend"><span><span class="hl-long">Long sentence</span></span><span><span class="hl-passive">Possible passive</span></span><span><span class="hl-jargon">Jargon</span></span><span><span class="hl-spell">Spelling</span></span></p>
+      <div class="vc-text" id="vc-marked"></div>
+      <ul class="vc-notes" id="vc-notes"></ul>
+    </section>
+
+    <h2>What the numbers mean</h2>
+    <p><strong>Reading grade</strong> is the Flesch-Kincaid grade level: roughly the years of school a reader needs to follow the text easily. For newsletters, websites and donor letters, grade 8 or lower reads comfortably. Grant applications and reports can run higher.</p>
+    <p><strong>Long sentences</strong> are over 25 words. One now and then is fine. Several in a row tire the reader.</p>
+    <p><strong>Possible passive</strong> flags phrases like “was approved by the board“. Passive voice isn’t wrong, but it hides who did what. The checker can’t always tell a passive verb from an adjective, so treat these as questions, not errors.</p>
+    <p><strong>Spelling</strong> looks for a mix of Canadian and US forms, such as colour and color in the same piece. Canadian spelling keeps the “ou” and “re” (colour, centre) but uses “ize” (organize).</p>
+
+    <h2>What it can’t check</h2>
+    <p>The checker reads mechanics. It can’t tell whether a paragraph sounds like your organization, uses your program names the right way or matches what your team agreed. That’s what a style guide is for. A <a href="../pricing/index.html">Voice Check</a> compares a sample of your writing against how you want to sound and tells you where it drifts.</p>
+    <div class="cta-row">
+      <a class="btn btn-primary" href="../pricing/index.html">Book a Voice Check</a>
+      <a class="btn btn-secondary" href="../voice-match/index.html">Try voice match</a>
+    </div>
+  </article>
+  </main>
+
+<script>
+(function () {
+  var input = document.getElementById('vc-input');
+  var panel = document.getElementById('vc-result');
+  var clearBtn = document.getElementById('vc-clear');
+  var SAMPLE = "Going forward, our organization will leverage its robust network of stakeholders in order to facilitate impactful programming for youth across the region. The new centre was officially opened by the Mayor on Saturday, and over 200 families attended the event, which included a barbecue, a colour run and a series of workshops that were designed by our volunteers to empower participants to reach out to local partners. Donations can be made online! Our program center is open weekdays.";
+
+  // Plain-language swaps for common jargon and wordy phrases.
+  var JARGON = {
+    'utilize': 'use', 'utilise': 'use', 'utilization': 'use', 'leverage': 'use', 'leveraging': 'using',
+    'facilitate': 'help, run or lead', 'facilitating': 'helping or running', 'synergy': 'name the shared benefit',
+    'synergies': 'name the shared benefits', 'stakeholders': 'name the people: members, donors, parents',
+    'impactful': 'say what changed', 'best-in-class': 'say what makes it good', 'world-class': 'say what makes it good',
+    'cutting-edge': 'new', 'robust': 'strong, or say how', 'going forward': 'from now on, or cut it',
+    'moving forward': 'from now on, or cut it', 'reach out': 'contact, call or email', 'reach out to': 'contact, call or email',
+    'circle back': 'come back to', 'touch base': 'talk', 'in order to': 'to', 'at this point in time': 'now',
+    'due to the fact that': 'because', 'prior to': 'before', 'commence': 'start', 'deliverables': 'say what you will deliver',
+    'actionable': 'practical', 'paradigm': 'model or approach', 'holistic': 'whole, or say what it covers',
+    'empower': 'help, or say how', 'ecosystem': 'network or community', 'value-add': 'benefit', 'bandwidth': 'time',
+    'low-hanging fruit': 'easy wins', 'deep dive': 'close look', 'at the end of the day': 'cut it', 'in terms of': 'about, or cut it',
+    'optimize': 'improve', 'operationalize': 'put in place', 'capacity building': 'training, or say what it builds',
+    'thought leadership': 'say what you know', 'best practices': 'what works', 'innovative': 'say what is new'
+  };
+  var jargonKeys = Object.keys(JARGON).sort(function (a, b) { return b.length - a.length; });
+  var jargonRe = new RegExp('\\b(' + jargonKeys.map(function (k) { return k.replace(/[-]/g, '[- ]?'); }).join('|') + ')\\b', 'gi');
+
+  var IRREGULAR = 'built|made|done|given|taken|seen|known|held|sent|paid|told|found|left|kept|brought|bought|caught|taught|run|set|put|shown|written|chosen|spoken|broken|driven|led|won|met|lost|sold|spent|hit|cut|begun|drawn|grown|thrown|worn|forgotten|hidden|understood|awarded|funded';
+  var passiveRe = new RegExp('\\b(am|is|are|was|were|be|been|being)\\s+(?:\\w+ly\\s+)?(\\w+ed|' + IRREGULAR + ')\\b(?:\\s+by\\b)?', 'gi');
+  // Common "-ed" adjectives after "is/are" that aren't passive.
+  var NOT_PASSIVE = /^(interested|excited|tired|bored|pleased|concerned|involved|based|located|required|supposed|used|qualified|committed|dedicated|married|scared|worried|united|limited|detailed|talented|experienced|focused|related|engaged|thrilled|delighted|proud|need|red|bed|shed)$/i;
+
+  // Canadian or British form first, US form second.
+  var CA_US = [
+    [/\b(colo|hono|favo|labo|neighbo|behavio|endeavo|rumo|savo|harbo|humo|vigo|flavo|odo|armo|parlo)(u?)r(s|ed|ing|ful|able|ite|ites|hood)?\b/gi, function (m) { return m[2] ? 'ca' : 'us'; }],
+    [/\b(cent|theat|fib|lit|meag|calib)(re|er)(s|d|ed)?\b/gi, function (m) { return m[2].toLowerCase() === 're' ? 'ca' : 'us'; }],
+    [/\b(defen|offen)(c|s)e\b/gi, function (m) { return m[2].toLowerCase() === 'c' ? 'ca' : 'us'; }],
+    [/\b(travel|cancel|model|label|counsel|fuel|signal|total|level)(l?)(ed|ing|er|ers)\b/gi, function (m) { return m[2] ? 'ca' : 'us'; }],
+    [/\b(catalog|dialog|analog)(ue)?(s)?\b/gi, function (m) { return m[2] ? 'ca' : 'us'; }],
+    [/\bcheques?\b/gi, function () { return 'ca'; }]
+  ];
+  var ISE = /\b(organis|recognis|realis|prioritis|apologis|emphasis|summaris|minimis|maximis|criticis|specialis|finalis|optimis|mobilis|categoris|customis)(e|es|ed|ing|ation|ations)\b/gi;
+
+  function words(t) { return t.match(/[A-Za-zÀ-ɏ]+(?:['’][A-Za-z]+)*/g) || []; }
+  function syllables(w) {
+    w = w.toLowerCase().replace(/[^a-z]/g, '');
+    if (w.length <= 3) return 1;
+    w = w.replace(/(?:[^laeiouy]es|[^laeiouy]ed|[^laeiouy]e)$/, '').replace(/^y/, '');
+    var m = w.match(/[aeiouy]{1,2}/g);
+    return m ? m.length : 1;
+  }
+  function esc(s) { return s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;'); }
+
+  function analyse(text) {
+    var marks = [];
+    var sentences = [];
+    var re = /[^.!?\n]+(?:[.!?]+["'”’)\]]*|(?=\n)|$)/g, m;
+    while ((m = re.exec(text))) {
+      if (!m[0].trim()) { if (re.lastIndex === m.index) re.lastIndex++; continue; }
+      var lead = m[0].length - m[0].replace(/^\s+/, '').length;
+      sentences.push({ start: m.index + lead, end: m.index + m[0].length, n: words(m[0]).length });
+    }
+    var counted = sentences.filter(function (s) { return s.n > 0; });
+    var w = words(text);
+    var syl = w.reduce(function (a, x) { return a + syllables(x); }, 0);
+    var nS = Math.max(counted.length, 1), nW = Math.max(w.length, 1);
+    var grade = 0.39 * (w.length / nS) + 11.8 * (syl / nW) - 15.59;
+
+    var found = { passive: [], jargon: [], ca: [], us: [], ise: [] };
+    while ((m = passiveRe.exec(text))) {
+      if (NOT_PASSIVE.test(m[2])) continue;
+      marks.push([m.index, m.index + m[0].length, 'hl-passive']);
+      found.passive.push(m[0].trim());
+    }
+    while ((m = jargonRe.exec(text))) {
+      var norm = jargonKeys.filter(function (k) { return new RegExp('^' + k.replace(/[-]/g, '[- ]?') + '$', 'i').test(m[1]); })[0];
+      marks.push([m.index, m.index + m[0].length, 'hl-jargon']);
+      found.jargon.push([m[1], JARGON[norm]]);
+    }
+    CA_US.forEach(function (pair) {
+      var r = pair[0]; r.lastIndex = 0;
+      while ((m = r.exec(text))) {
+        var side = pair[1](m);
+        found[side].push(m[0]);
+        marks.push([m.index, m.index + m[0].length, 'hl-spell', side]);
+      }
+    });
+    ISE.lastIndex = 0;
+    while ((m = ISE.exec(text))) {
+      if (/^emphasis$/i.test(m[0])) continue;
+      found.ise.push(m[0]);
+      marks.push([m.index, m.index + m[0].length, 'hl-spell', 'ise']);
+    }
+    var mixed = found.ca.length && found.us.length;
+    // Only mark spelling when there is something to fix.
+    marks = marks.filter(function (k) { return k[2] !== 'hl-spell' || k[3] === 'ise' || mixed; });
+
+    return { text: text, sentences: sentences, counted: counted, words: w.length, grade: grade, marks: marks, found: found, mixed: mixed };
+  }
+
+  function renderMarked(r) {
+    var text = r.text, html = '', pos = 0;
+    var marks = r.marks.slice().sort(function (a, b) { return a[0] - b[0] || b[1] - a[1]; });
+    var clean = [], last = -1;
+    marks.forEach(function (k) { if (k[0] >= last) { clean.push(k); last = k[1]; } });
+    function inner(from, to) {
+      var out = '', p = from;
+      clean.forEach(function (k) {
+        if (k[0] < from || k[1] > to) return;
+        out += esc(text.slice(p, k[0])) + '<mark class="' + k[2] + '">' + esc(text.slice(k[0], k[1])) + '</mark>';
+        p = k[1];
+      });
+      return out + esc(text.slice(p, to));
+    }
+    r.sentences.forEach(function (s) {
+      html += inner(pos, s.start);
+      var body = inner(s.start, s.end);
+      html += s.n > 25 ? '<span class="hl-long" title="' + s.n + ' words">' + body + '</span>' : body;
+      pos = s.end;
+    });
+    html += inner(pos, text.length);
+    return html;
+  }
+
+  function uniq(list) {
+    var seen = {}, out = [];
+    list.forEach(function (x) { var k = (Array.isArray(x) ? x[0] : x).toLowerCase(); if (!seen[k]) { seen[k] = 1; out.push(x); } });
+    return out;
+  }
+  function note(title, body, ok) {
+    var li = document.createElement('li');
+    var t = document.createElement('span');
+    t.className = 'vc-note-title' + (ok ? ' vc-ok' : '');
+    t.textContent = title;
+    li.appendChild(t);
+    if (body) li.appendChild(document.createTextNode(body));
+    return li;
+  }
+  function quoteList(list) { return list.map(function (x) { return '“' + x + '”'; }).join(', '); }
+
+  function render(r) {
+    var avg = r.counted.length ? r.words / r.counted.length : 0;
+    document.getElementById('vc-words').textContent = r.words;
+    document.getElementById('vc-sentences').textContent = r.counted.length;
+    document.getElementById('vc-avg').textContent = avg.toFixed(1);
+    document.getElementById('vc-grade').textContent = Math.max(0, r.grade).toFixed(1);
+    document.getElementById('vc-marked').innerHTML = renderMarked(r);
+
+    var notes = document.getElementById('vc-notes');
+    notes.innerHTML = '';
+    var g = Math.max(0, r.grade);
+    notes.appendChild(g <= 8
+      ? note('Reading level: comfortable. ', 'Grade ' + g.toFixed(1) + ' suits newsletters, websites and donor letters.', true)
+      : note('Reading level: grade ' + g.toFixed(1) + '. ', g <= 11 ? 'Fine for reports and grant applications. For a general audience, aim for grade 8: shorter sentences and shorter words bring it down.' : 'Hard going for a general audience. Split the longest sentences and swap long words for short ones.'));
+
+    var long = r.counted.filter(function (s) { return s.n > 25; });
+    notes.appendChild(long.length
+      ? note(long.length + (long.length === 1 ? ' long sentence. ' : ' long sentences. '), 'The longest runs ' + Math.max.apply(null, long.map(function (s) { return s.n; })) + ' words. Try splitting it where the idea changes.')
+      : note('No sentences over 25 words.', '', true));
+
+    var p = uniq(r.found.passive);
+    notes.appendChild(p.length
+      ? note(p.length + ' possible passive ' + (p.length === 1 ? 'phrase. ' : 'phrases. '), quoteList(p.slice(0, 4)) + (p.length > 4 ? ' and more' : '') + '. Would naming who did it read better?')
+      : note('No passive voice spotted.', '', true));
+
+    var j = uniq(r.found.jargon);
+    if (j.length) {
+      notes.appendChild(note(j.length + ' jargon ' + (j.length === 1 ? 'term. ' : 'terms. '),
+        j.slice(0, 6).map(function (x) { return '“' + x[0] + '”: ' + x[1]; }).join('; ') + (j.length > 6 ? '; and more' : '') + '.'));
+    } else {
+      notes.appendChild(note('No jargon from the list.', '', true));
+    }
+
+    if (r.mixed) {
+      notes.appendChild(note('Mixed Canadian and US spelling. ', 'Canadian: ' + quoteList(uniq(r.found.ca).slice(0, 4)) + '. US: ' + quoteList(uniq(r.found.us).slice(0, 4)) + '. Pick one and write it down.'));
+    } else if (r.found.ca.length || r.found.us.length) {
+      notes.appendChild(note('Spelling is consistent.', (r.found.ca.length ? 'Canadian or British' : 'US') + ' forms throughout.', true));
+    }
+    if (r.found.ise.length) {
+      notes.appendChild(note('British "-ise" spelling. ', quoteList(uniq(r.found.ise).slice(0, 4)) + '. Canadian and US spelling both use "-ize": organize, recognize.'));
+    }
+    var bangs = (r.text.match(/!/g) || []).length;
+    if (bangs > 1) notes.appendChild(note(bangs + ' exclamation marks. ', 'More than one in a short piece starts to sound like shouting.'));
+  }
+
+  var timer, tracked = false;
+  function run() {
+    var text = input.value;
+    clearBtn.hidden = !text;
+    if (!words(text).length) { panel.hidden = true; return; }
+    render(analyse(text));
+    panel.hidden = false;
+    if (!tracked) {
+      tracked = true;
+      try { if (window.gtag) window.gtag('event', 'voice_checker_used'); } catch (x) {}
+    }
+  }
+  input.addEventListener('input', function () { clearTimeout(timer); timer = setTimeout(run, 250); });
+  document.getElementById('vc-sample').addEventListener('click', function () { input.value = SAMPLE; run(); input.focus(); });
+  clearBtn.addEventListener('click', function () { input.value = ''; run(); input.focus(); });
+})();
+</script>
+
+  <footer>
+    <div class="footer-meta">
+      <span>&copy; <span id="year"></span> Housestyle Co.</span>
+      <span class="footer-links"><a href="../about/index.html">About</a><a href="../free-template/index.html">Free template</a><a href="https://housestyleca.substack.com" target="_blank" rel="noopener">Newsletter</a></span>
+      <span>hello@housestyle.ca</span>
+    </div>
+  </footer>
+
+</div>
+<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
