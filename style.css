@@ -184,6 +184,11 @@ footer{padding:0 0 60px;}
 .start-here{margin:48px 0;padding:28px;background:var(--paper-2);border-radius:4px;display:grid;grid-template-columns:1fr auto;gap:12px 32px;align-items:start;}
 .start-here .template-cta-title{margin:0 0 8px;}
 .start-here .template-cta-body{margin:0;max-width:520px;}
+.start-here .vc-lede{font-family:var(--font-display);font-size:19px;line-height:1.4;color:var(--ink);margin:0 0 12px;max-width:520px;}
+.start-here .vc-list{margin:12px 0 0;padding-left:20px;font-size:15px;line-height:1.6;color:var(--ink-soft);max-width:520px;}
+.start-here .vc-list li{margin-bottom:6px;}
+.start-here .vc-after{margin-top:12px;}
+.start-here .vc-promise{font-size:15px;line-height:1.6;color:var(--stamp);margin:12px 0 0;max-width:520px;}
 .start-here .btn{grid-column:1 / -1;justify-self:start;margin-top:8px;}
 .priced .entry{grid-template-columns:56px 1fr auto;}
 .price{text-align:right;white-space:nowrap;padding-top:2px;}

@@ -4,12 +4,12 @@
 
 A style guide here covers voice and tone, organization-specific terminology, and formatting rules, so that everyone who writes for an organization (staff, volunteers, freelancers and AI tools) sounds like the same organization. Contact: hello@housestyle.ca.
 
-## Services and prices (CAD, starting prices)
+## Services and prices (CAD; the Voice Check is a fixed price, the rest are starting prices)
 
-- [Voice Check](https://housestyle.ca/pricing/): from C$950. A one-hour call and a short findings memo.
-- [Foundations](https://housestyle.ca/pricing/): from C$3,500. Content audit, stakeholder interviews and a first-version style guide.
+- [Voice Check](https://housestyle.ca/pricing/): C$950, fixed. A review of 12 recent pieces, three of them redlined, a one-page rule sheet and a sixty-minute call. Fully credited toward Foundations within 60 days.
+- [Foundations](https://housestyle.ca/pricing/): from C$3,500. Content audit, stakeholder interviews and a first-version style guide, with a review and approval flow and a team training session included.
 - [Overhaul](https://housestyle.ca/pricing/): from C$3,000. Gap analysis and a revised edition of an existing style guide.
-- [Voice Partner](https://housestyle.ca/pricing/): from C$650 per month. Ongoing style guide maintenance and support; six-month minimum.
+- [Voice Partner](https://housestyle.ca/pricing/): from C$650 per month. Ongoing style guide maintenance and support; style questions answered within two business days, or a week of that month's fee is credited; six-month minimum.
 - Add-ons: an AI-ready edition (from C$900), a review and approval flow (from C$950), and team training (from C$650 per session).
 
 ## Free tools
