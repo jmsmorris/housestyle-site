@@ -107,7 +107,7 @@
     <section class="tool-panel no-print" id="sb-get" aria-labelledby="sb-get-title">
       <h2 id="sb-get-title">Download your style sheet</h2>
       <p>Tell me where to send updates and the download starts right away. It opens in Word, Google Docs or Pages, so you can keep adding to it.</p>
-      <form class="site-form" id="sb-gate" data-hs-form="779cf74d-d111-4294-a57d-38f63f5cb874" data-success="Your style sheet is downloading. If it didn't start, use the button below.">
+      <form class="site-form" id="sb-gate" data-crm-form="style-sheet" data-success="Your style sheet is downloading. If it didn't start, use the button below.">
         <div class="form-row">
           <div class="form-field"><label for="sb-first">First name</label><input id="sb-first" name="firstname" autocomplete="given-name"></div>
           <div class="form-field"><label for="sb-email">Email <span class="req" aria-hidden="true">*</span></label><input id="sb-email" type="email" name="email" autocomplete="email" required></div>
@@ -263,7 +263,7 @@
   form.addEventListener('input', render);
   form.addEventListener('change', render);
   form.addEventListener('submit', function (e) { e.preventDefault(); });
-  document.getElementById('sb-gate').addEventListener('hsform:sent', function () {
+  document.getElementById('sb-gate').addEventListener('form:sent', function () {
     download();
     document.getElementById('sb-after').hidden = false;
     try { if (window.gtag) window.gtag('event', 'style_sheet_download'); } catch (x) {}

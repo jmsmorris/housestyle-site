@@ -10,7 +10,7 @@ A single-page static site. No build step, no dependencies to install — it's on
 ## Before you deploy
 
 1. **Replace the placeholder contact info.** Search the file for `hello@housestyle.ca` (appears twice) and swap in your real email once you've registered a domain.
-2. **Forms are HubSpot embedded forms.** The contact form (`index.html`) and the free-template signup (`free-template/index.html`) load HubSpot's form embed (portal `343915332`, region `na3`). Form IDs are in each page's `hbspt.forms.create` call. HubSpot draws the forms inside an iframe, so their look (colours, fonts, buttons) is set in HubSpot's form editor under the Style tab, not in `style.css`. Fields, labels, Captcha and notifications are managed there too. After a successful submit, the free-template page listens for HubSpot's submit message and sends the visitor to the PDF.
+2. **Forms send to the Housestyle CRM.** The four forms (contact on `index.html`, Voice Check on `pricing/`, the free template and the style sheet builder) are the site's own markup, styled by `style.css`. `forms.js` posts each entry to `https://crm.housestyle.ca/api/intake`, where it becomes or updates a customer record. Each form names itself with `data-crm-form` (`contact`, `voice-check`, `free-template`, `style-sheet`). After a successful send, a form can redirect (`data-redirect`) or show its `data-success` message, and it fires a `form:sent` event that the style sheet builder uses to start its download.
 3. **Domain.** Once you've confirmed availability (see your registrar search), point it at wherever you deploy.
 
 ## Deploy it — pick one
@@ -63,9 +63,9 @@ A single-page static site. No build step, no dependencies to install — it's on
 
 ### Important: this isn't really gated yet
 
-A static site has no server, so there's no way for `index.html` to actually check that someone submitted the form before letting them reach `thank-you.html` — right now, anyone who guesses or is given the `thank-you.html` URL directly can download the PDF without ever entering an email. The form redirects to the PDF only after HubSpot confirms the submission, but the PDF itself remains a public file.
+A static site has no server, so there's no way for `index.html` to actually check that someone submitted the form before letting them reach `thank-you.html` — right now, anyone who guesses or is given the `thank-you.html` URL directly can download the PDF without ever entering an email. The form redirects to the PDF only after the CRM confirms the submission, but the PDF itself remains a public file.
 
-**Signups are captured in HubSpot.** The embedded form on `free-template/index.html` submits to HubSpot and only redirects to the download page if HubSpot accepts it. The page itself still isn't a true gate, since the PDF is a public file.
+**Signups are captured in the Housestyle CRM.** The form on `free-template/index.html` submits to the CRM and only redirects to the download page if the CRM accepts it. The page itself still isn't a true gate, since the PDF is a public file.
 
 Once real signups are flowing in, consider also removing the direct link to the PDF from search indexing (the page already has `noindex` set, which stops Google from indexing it — but that's not the same as making it inaccessible to someone with the link).
 
