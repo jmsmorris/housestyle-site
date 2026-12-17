@@ -99,24 +99,23 @@
 </script>
 <link rel="alternate" type="application/rss+xml" title="Housestyle Co. blog" href="https://housestyle.ca/blog/feed.xml">
 </head>
-<body>
-<div class="wrap">
-
-  <nav class="nav" aria-label="Primary">
-    <a class="wordmark" href="../index.html">Housestyle Co<span>.</span></a>
+<body class="page-article">
+<nav class="nav" aria-label="Primary">
+  <div class="container">
+    <a class="wordmark" href="../index.html" aria-label="Housestyle Co., home">Housestyle Co<span>.</span></a>
     <div class="navlinks">
       <a href="../index.html#services">Services</a>
       <a href="../pricing/index.html">Pricing</a>
-      <a href="index.html">Blog</a>
+      <a href="../blog/index.html" aria-current="page">Blog</a>
       <a href="../tools/index.html">Tools</a>
       <a class="nav-cta" href="../index.html#contact">Contact</a>
     </div>
-  </nav>
-
-  <header class="article-header">
+  </div>
+</nav>
+<div class="container page"><header class="article-header">
     <a class="breadcrumb" href="index.html">Back to the blog</a>
     <h1 class="article-title">What Actually Goes Into a Style Guide (Beyond Grammar)</h1>
-    <p class="article-meta"><span class="article-category">Building a guide</span> By <a href="../about/index.html">Jacob Morris</a> &middot; <time datetime="2026-09-14">14 September 2026</time></p>
+    <p class="article-meta"><span class="article-category">Building a guide</span> By <a href="../about/index.html">Jacob Morris</a>, <time datetime="2026-09-14">14 September 2026</time></p>
   </header>
 
   <main>
@@ -165,16 +164,13 @@
     <span><a href="signs-youve-outgrown-unwritten-style-rules.html">Next: Seven Signs Your Organization Has Outgrown Its "Unwritten" Style Rules</a></span>
   </div>
   </main>
-
-  <footer>
-    <div class="footer-meta">
-      <span>&copy; <span id="year"></span> Housestyle Co.</span>
-      <span class="footer-links"><a href="../about/index.html">About</a><a href="../free-template/index.html">Free template</a><a href="https://housestyleca.substack.com" target="_blank" rel="noopener">Newsletter</a></span>
-      <span>hello@housestyle.ca</span>
-    </div>
-  </footer>
-
 </div>
+<footer class="colophon">
+  <div class="container">
+    <p>&copy; <span id="year"></span> Housestyle Co. Writing style guides for growing organizations in Ontario and beyond. Write to <a href="mailto:hello@housestyle.ca">hello@housestyle.ca</a>, read <a href="../about/index.html">about the studio</a>, get the <a href="../free-template/index.html">free template</a>, or subscribe to the <a href="https://housestyleca.substack.com" target="_blank" rel="noopener">newsletter</a>.</p>
+  </div>
+</footer>
+
 <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
 </body>
 </html>

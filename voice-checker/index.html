@@ -64,11 +64,10 @@
 }
 </script>
 </head>
-<body>
-<div class="wrap">
-
-  <nav class="nav" aria-label="Primary">
-    <a class="wordmark" href="../index.html">Housestyle Co<span>.</span></a>
+<body class="page-tool">
+<nav class="nav" aria-label="Primary">
+  <div class="container">
+    <a class="wordmark" href="../index.html" aria-label="Housestyle Co., home">Housestyle Co<span>.</span></a>
     <div class="navlinks">
       <a href="../index.html#services">Services</a>
       <a href="../pricing/index.html">Pricing</a>
@@ -76,9 +75,9 @@
       <a href="../tools/index.html">Tools</a>
       <a class="nav-cta" href="../index.html#contact">Contact</a>
     </div>
-  </nav>
-
-  <header class="article-header">
+  </div>
+</nav>
+<div class="container page"><header class="article-header">
     <h1 class="article-title">How does your writing read?</h1>
     <p class="article-meta">Free voice checker</p>
   </header>
@@ -326,16 +325,13 @@
   clearBtn.addEventListener('click', function () { input.value = ''; run(); input.focus(); });
 })();
 </script>
-
-  <footer>
-    <div class="footer-meta">
-      <span>&copy; <span id="year"></span> Housestyle Co.</span>
-      <span class="footer-links"><a href="../about/index.html">About</a><a href="../free-template/index.html">Free template</a><a href="https://housestyleca.substack.com" target="_blank" rel="noopener">Newsletter</a></span>
-      <span>hello@housestyle.ca</span>
-    </div>
-  </footer>
-
 </div>
+<footer class="colophon">
+  <div class="container">
+    <p>&copy; <span id="year"></span> Housestyle Co. Writing style guides for growing organizations in Ontario and beyond. Write to <a href="mailto:hello@housestyle.ca">hello@housestyle.ca</a>, read <a href="../about/index.html">about the studio</a>, get the <a href="../free-template/index.html">free template</a>, or subscribe to the <a href="https://housestyleca.substack.com" target="_blank" rel="noopener">newsletter</a>.</p>
+  </div>
+</footer>
+
 <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
 </body>
 </html>

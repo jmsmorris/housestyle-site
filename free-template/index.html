@@ -35,20 +35,11 @@
 <link rel="stylesheet" href="../style.css">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 fill=%22%23EDE4C8%22/><rect x=%2222%22 y=%2222%22 width=%2256%22 height=%2256%22 fill=%22none%22 stroke=%22%23B8402C%22 stroke-width=%228%22/></svg>">
 
-<style>
-.gate-wrap{max-width:560px;}
-.gate-note{font-size:13px;color:var(--muted);margin-top:14px;}
-.includes{margin:40px 0;padding:28px;background:var(--paper-2);border-radius:4px;}
-.includes-title{font-family:var(--font-body);font-size:14px;font-weight:500;color:var(--stamp);margin:0 0 16px;}
-.includes ul{margin:0;padding-left:20px;}
-.includes li{font-size:15px;line-height:1.7;color:var(--ink-soft);}
-</style>
 </head>
-<body>
-<div class="wrap gate-wrap">
-
-  <nav class="nav" aria-label="Primary">
-    <a class="wordmark" href="../index.html">Housestyle Co<span>.</span></a>
+<body class="page-form">
+<nav class="nav" aria-label="Primary">
+  <div class="container">
+    <a class="wordmark" href="../index.html" aria-label="Housestyle Co., home">Housestyle Co<span>.</span></a>
     <div class="navlinks">
       <a href="../index.html#services">Services</a>
       <a href="../pricing/index.html">Pricing</a>
@@ -56,12 +47,12 @@
       <a href="../tools/index.html">Tools</a>
       <a class="nav-cta" href="../index.html#contact">Contact</a>
     </div>
-  </nav>
-
-  <header class="hero">
-    <h1 class="headword" style="font-size:44px;">The Style Guide<br>Starter Template</h1>
+  </div>
+</nav>
+<div class="container page"><header class="hero">
+    <h1 class="headword">The Style Guide<br>Starter Template</h1>
     <p class="tagline">So you always sound like yourselves—starting today.</p>
-    <p class="definition" style="font-size:17px;">
+    <p class="definition">
       A fill-in-the-blank first draft covering voice &amp; tone, terminology, and formatting basics—the
       core of what belongs in every organization's style guide. Ready in under an hour.
     </p>
@@ -91,16 +82,13 @@
     <noscript><p class="form-status is-error">This form needs JavaScript. Email hello@housestyle.ca instead.</p></noscript>
 
   <p class="gate-note">No spam—just the template, and occasionally a note when something like this is worth sharing. Unsubscribe anytime.</p>
-
-  <footer style="margin-top:60px;">
-    <div class="footer-meta">
-      <span>&copy; <span id="year"></span> Housestyle Co.</span>
-      <span class="footer-links"><a href="../about/index.html">About</a><a href="index.html">Free template</a><a href="https://housestyleca.substack.com" target="_blank" rel="noopener">Newsletter</a></span>
-      <span>hello@housestyle.ca</span>
-    </div>
-  </footer>
-
 </div>
+<footer class="colophon">
+  <div class="container">
+    <p>&copy; <span id="year"></span> Housestyle Co. Writing style guides for growing organizations in Ontario and beyond. Write to <a href="mailto:hello@housestyle.ca">hello@housestyle.ca</a>, read <a href="../about/index.html">about the studio</a>, get the <a href="../free-template/index.html">free template</a>, or subscribe to the <a href="https://housestyleca.substack.com" target="_blank" rel="noopener">newsletter</a>.</p>
+  </div>
+</footer>
+
 <script>
 document.getElementById('year').textContent = new Date().getFullYear();
 
