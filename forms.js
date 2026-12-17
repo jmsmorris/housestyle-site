@@ -2,7 +2,8 @@
 // (crm.housestyle.ca), where each entry becomes or updates a customer record.
 // Each form carries data-crm-form="<form name>" (contact, voice-check,
 // free-template or style-sheet) and, optionally, data-redirect="<url>" to send
-// the visitor somewhere after a successful send.
+// the visitor somewhere after a successful send, and data-success-link (with
+// data-success-link-text) to show a button, such as the booking link, after the thank-you.
 // Fields the CRM reads: firstname, lastname, email, company, message, and the
 // hidden honeypot `website`.
 (function () {
@@ -58,6 +59,16 @@
           }
           form.querySelectorAll('.form-field, .form-row, button[type="submit"]').forEach(function (el) { el.hidden = true; });
           say(form, form.dataset.success || 'Thanks. Your note is in, and I’ll be in touch soon.');
+          // Optional next step after the thank-you, such as the booking link.
+          if (form.dataset.successLink) {
+            var next = document.createElement('a');
+            next.className = 'btn btn-primary';
+            next.href = form.dataset.successLink;
+            next.target = '_blank';
+            next.rel = 'noopener';
+            next.textContent = form.dataset.successLinkText || 'Book a call';
+            form.querySelector('.form-status').after(next);
+          }
         })
         .catch(function (err) {
           button.disabled = false;
