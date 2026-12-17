@@ -63,7 +63,7 @@ A single-page static site. No build step, no dependencies to install — it's on
 
 ### Important: this isn't really gated yet
 
-A static site has no server, so there's no way for `index.html` to actually check that someone submitted the form before letting them reach `thank-you.html` — right now, anyone who guesses or is given the `thank-you.html` URL directly can download the PDF without ever entering an email. The form redirects to the PDF only after the CRM confirms the submission, but the PDF itself remains a public file.
+A static site has no server, so there's no way for `index.html` to actually check that someone submitted the form before letting them reach `thank-you.html` — right now, anyone who guesses or is given the `thank-you.html` URL directly can download the PDF without ever entering an email. The form redirects to `thank-you.html` (which starts the download and offers the Voice Check) only after the CRM confirms the submission, but the PDF itself remains a public file.
 
 **Signups are captured in the Housestyle CRM.** The form on `free-template/index.html` submits to the CRM and only redirects to the download page if the CRM accepts it. The page itself still isn't a true gate, since the PDF is a public file.
 

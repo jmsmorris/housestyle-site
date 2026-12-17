@@ -272,6 +272,11 @@ document.getElementById('year').textContent = new Date().getFullYear();
     });
   });
 
+  // Links from other pages (#book-voice-check) open the form straight away.
+  if (location.hash === '#book-voice-check' && dialog.showModal) {
+    dialog.showModal();
+    history.replaceState(null, '', location.pathname + location.search);
+  }
   dialog.querySelector('.dialog-close').addEventListener('click', function(){ dialog.close(); });
   // Close when the dimmed area outside the box is clicked.
   dialog.addEventListener('click', function(event){

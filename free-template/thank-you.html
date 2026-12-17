@@ -33,12 +33,14 @@
 <div class="container page"><header class="hero">
     <h1 class="headword">Here's your<br>template.</h1>
     <p class="definition">
-      Fill it out in under an hour. When you're ready for the rest of the guide—and someone to keep it
-      current—that's what the fractional retainer is for.
+      Your download should start on its own. If it doesn't, use the button below. Fill it out in under an hour.
+    </p>
+    <p class="definition">
+      Want a second set of eyes before you do? A Voice Check redlines three of your recent pieces and gives your team a one-page rule sheet to use right away.
     </p>
     <div class="cta-row">
-      <a class="btn btn-primary" href="Housestyle-Co-Style-Guide-Starter-Template.pdf" download>Download the PDF</a>
-      <a class="btn btn-secondary" href="../index.html#contact">Talk to Jacob</a>
+      <a class="btn btn-primary" id="tpl-download" href="Housestyle-Co-Style-Guide-Starter-Template.pdf" download>Download the PDF</a>
+      <a class="btn btn-secondary" href="../pricing/index.html#book-voice-check">Book a Voice Check</a>
     </div>
   </header>
 </div>
@@ -48,6 +50,13 @@
   </div>
 </footer>
 
-<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+<script>
+document.getElementById('year').textContent = new Date().getFullYear();
+// Start the download for visitors arriving from the sign-up form.
+if (location.search.indexOf('download=1') !== -1) {
+  document.getElementById('tpl-download').click();
+  history.replaceState(null, '', location.pathname);
+}
+</script>
 </body>
 </html>
