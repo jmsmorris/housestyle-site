@@ -175,6 +175,10 @@ section { scroll-margin-top: calc(var(--nav-h) + var(--space-lg)); }
 .page-form .page > .site-form { grid-column: 8 / span 5; grid-row: 1 / span 2; align-self: center; margin-top: var(--space-3xl); background: var(--color-paper-2); padding: var(--space-xl); border-radius: var(--radius-card); }
 .page-form .gate-note { grid-column: 8 / span 5; font-size: var(--text-sm); color: var(--color-ink-2); margin-top: var(--space-md); }
 .page-form .page > .hero .cta-row { margin-top: var(--space-md); }
+.page-form .template-more { grid-column: 1 / span 8; max-width: none; margin-top: var(--space-3xl); border-top: 1px solid var(--color-rule-strong); padding-top: var(--space-lg); }
+.page-form .template-more > h2:first-child { margin-top: 0; }
+.page-form .template-more h3 { font-size: var(--text-lg); color: var(--color-ink); margin-top: var(--space-lg); }
+.page-form .template-more h3 + p { margin-top: var(--space-xs); }
 
 /* ---------- tools and the quiz: the working surface on eight columns ---------- */
 .page-tool .article-body { grid-column: 1 / span 8; max-width: none; }
@@ -253,7 +257,7 @@ a:focus-visible, button:focus-visible, .btn:focus-visible, summary:focus-visible
 @media (max-width: 60rem) {
   .article-header > *, .price-intro > *, .page > .hero > *, .article-body, .page-tool .article-body, .template-cta > *, .template-cta .template-cta-title, .contact > *,
   .start-here > div:first-child, .start-here > .price, .start-here > .btn, .services.priced > .section-title, .addons > .section-title, .entry, .addon,
-  .page-form .page > .hero, .page-form .includes, .page-form .page > .site-form, .page-form .gate-note { grid-column: 1 / -1; grid-row: auto; }
+  .page-form .page > .hero, .page-form .includes, .page-form .page > .site-form, .page-form .gate-note, .page-form .template-more { grid-column: 1 / -1; grid-row: auto; }
   .services.priced > .section-title, .addons > .section-title { position: static; margin-bottom: var(--space-lg); }
   .price-intro p, .definition, .article-meta, .page-form .page > .hero > * { grid-column: 1 / -1; }
   .article-header, .price-intro, .page > .hero { padding-block: var(--space-2xl) var(--space-xl); margin-bottom: var(--space-xl); }
