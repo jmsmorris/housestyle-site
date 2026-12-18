@@ -3,8 +3,123 @@
     {
       "source": "/(.*)\\.md",
       "headers": [
-        { "key": "X-Robots-Tag", "value": "noindex, nofollow" }
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        }
       ]
+    }
+  ],
+  "redirects": [
+    {
+      "source": "/blog/ai-style-checker-90-page-guide/",
+      "destination": "/blog/ai-style-checker-90-page-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/blog/hidden-cost-of-inconsistent-writing/",
+      "destination": "/blog/hidden-cost-of-inconsistent-writing.html",
+      "permanent": true
+    },
+    {
+      "source": "/blog/how-to-brief-a-freelancer/",
+      "destination": "/blog/how-to-brief-a-freelancer.html",
+      "permanent": true
+    },
+    {
+      "source": "/blog/how-to-roll-out-a-style-guide/",
+      "destination": "/blog/how-to-roll-out-a-style-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/blog/new-logo-words-havent-caught-up/",
+      "destination": "/blog/new-logo-words-havent-caught-up.html",
+      "permanent": true
+    },
+    {
+      "source": "/blog/signs-youve-outgrown-unwritten-style-rules/",
+      "destination": "/blog/signs-youve-outgrown-unwritten-style-rules.html",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sounding-like-one-organization/",
+      "destination": "/blog/sounding-like-one-organization.html",
+      "permanent": true
+    },
+    {
+      "source": "/blog/style-guide-brand-voice-glossary/",
+      "destination": "/blog/style-guide-brand-voice-glossary.html",
+      "permanent": true
+    },
+    {
+      "source": "/blog/what-goes-into-a-style-guide/",
+      "destination": "/blog/what-goes-into-a-style-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/blog/why-everyone-writes-differently/",
+      "destination": "/blog/why-everyone-writes-differently.html",
+      "permanent": true
+    },
+    {
+      "source": "/blog/why-your-organization-needs-a-style-guide/",
+      "destination": "/blog/why-your-organization-needs-a-style-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/blog/ai-style-checker-90-page-guide",
+      "destination": "/blog/ai-style-checker-90-page-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/blog/hidden-cost-of-inconsistent-writing",
+      "destination": "/blog/hidden-cost-of-inconsistent-writing.html",
+      "permanent": true
+    },
+    {
+      "source": "/blog/how-to-brief-a-freelancer",
+      "destination": "/blog/how-to-brief-a-freelancer.html",
+      "permanent": true
+    },
+    {
+      "source": "/blog/how-to-roll-out-a-style-guide",
+      "destination": "/blog/how-to-roll-out-a-style-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/blog/new-logo-words-havent-caught-up",
+      "destination": "/blog/new-logo-words-havent-caught-up.html",
+      "permanent": true
+    },
+    {
+      "source": "/blog/signs-youve-outgrown-unwritten-style-rules",
+      "destination": "/blog/signs-youve-outgrown-unwritten-style-rules.html",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sounding-like-one-organization",
+      "destination": "/blog/sounding-like-one-organization.html",
+      "permanent": true
+    },
+    {
+      "source": "/blog/style-guide-brand-voice-glossary",
+      "destination": "/blog/style-guide-brand-voice-glossary.html",
+      "permanent": true
+    },
+    {
+      "source": "/blog/what-goes-into-a-style-guide",
+      "destination": "/blog/what-goes-into-a-style-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/blog/why-everyone-writes-differently",
+      "destination": "/blog/why-everyone-writes-differently.html",
+      "permanent": true
+    },
+    {
+      "source": "/blog/why-your-organization-needs-a-style-guide",
+      "destination": "/blog/why-your-organization-needs-a-style-guide.html",
+      "permanent": true
     }
   ]
 }
