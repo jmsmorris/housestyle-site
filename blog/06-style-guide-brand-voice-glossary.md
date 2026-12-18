@@ -37,6 +37,20 @@ None of these terms are standardized. There's no governing body deciding that "s
 
 That's the thing to search for, whatever you end up calling it.
 
+## What a brand voice and content style guide includes
+
+Some organizations want both halves in one document: how you sound, and how you write things down. That combined version is what most people mean by a brand voice and content style guide. A useful one covers:
+
+- **Voice:** three to five words that describe how you sound, each with an example of what it looks like on the page and what it doesn't.
+- **Tone:** how that voice shifts for good news, hard news, routine updates, and asks for money or time.
+- **Terminology:** the official names of your programs, events, and teams, the words you use for the people you serve, and the words you avoid.
+- **Grammar and punctuation:** the handful of choices your team argues about, settled once: the Oxford comma, numbers, and capitalized job titles.
+- **Formatting:** dates, times, phone numbers, headings, and lists.
+- **Channel notes:** how the voice flexes across your website, email, social media, and reports.
+- **A checklist:** a short list writers run through before anything goes out.
+
+The brand voice half makes your writing sound like you. The content style half keeps it consistent from one writer to the next. Most small teams need both, and they fit comfortably in one document. To see what that looks like on the page, the [sample work page](../work/index.html) shows anonymized pages from finished guides.
+
 ## Which one do you actually need?
 
 In practice, most organizations that go looking for "brand voice guidelines" or a "tone of voice document" end up needing the fuller version once they start building it&mdash;because voice questions and grammar questions and terminology questions all come up in the same conversations, usually within the first few weeks of actually using the thing. Starting narrow isn't wrong. It's just worth knowing that the narrow version tends to grow into the full one.
