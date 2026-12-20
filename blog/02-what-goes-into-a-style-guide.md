@@ -5,7 +5,7 @@
 
 Ask most people what a style guide covers, and they'll say something like "grammar rules" or "whether to use the Oxford comma." That's part of it—but it's a small part. A good style guide is closer to an operating manual for how your organization communicates, and it covers a lot more ground than punctuation.
 
-Here's what actually belongs in one.
+In short, a style guide covers seven things: voice and tone, grammar and punctuation conventions, organization-specific terminology, formatting standards, inclusive and accurate language, channel-specific notes, and editorial checklists. Here's what each one involves.
 
 ## 1. Voice and tone
 

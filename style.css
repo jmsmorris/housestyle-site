@@ -325,3 +325,4 @@ a:focus-visible, button:focus-visible, .btn:focus-visible, summary:focus-visible
   .faq > .section-title { position: static; margin-bottom: var(--space-lg); }
 }
 @media (max-width: 60rem) { .services.priced > .section-sub, .addons > .section-sub { margin-bottom: var(--space-lg); } }
+.price-intro .answer { color: var(--color-ink); }

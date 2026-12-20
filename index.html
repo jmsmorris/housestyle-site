@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-CA">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -24,11 +24,15 @@
 <meta property="og:title" content="Writing style guides for nonprofits and sport organizations">
 <meta property="og:description" content="Custom writing style guides for nonprofits and sport organizations: voice, tone, terminology and formatting.">
 <meta property="og:image" content="https://housestyle.ca/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The Housestyle Co. wordmark with the line “So you always sound like yourselves.”">
 <meta property="og:locale" content="en_CA">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Writing style guides for nonprofits and sport organizations">
 <meta name="twitter:description" content="Custom writing style guides for nonprofits and sport organizations: voice, tone, terminology and formatting.">
 <meta name="twitter:image" content="https://housestyle.ca/og-image.png">
+<meta name="twitter:image:alt" content="The Housestyle Co. wordmark with the line “So you always sound like yourselves.”">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -37,37 +41,162 @@
 
 <script type="application/ld+json">
 {
-  "@context": "https://schema.org",
   "@type": "ProfessionalService",
+  "@id": "https://housestyle.ca/#organization",
+  "@context": "https://schema.org",
   "name": "Housestyle Co.",
   "url": "https://housestyle.ca/",
   "description": "Housestyle Co. builds and maintains custom in-house writing style guides for growing organizations, covering voice, tone, terminology, and formatting. Specializes in nonprofits and sport organizations.",
   "email": "hello@housestyle.ca",
-  "areaServed": [{"@type": "Country", "name": "Canada"}, {"@type": "Country", "name": "United States"}],
-  "address": {"@type": "PostalAddress", "addressRegion": "ON", "addressCountry": "CA"},
+  "areaServed": [
+    {
+      "@type": "Country",
+      "name": "Canada"
+    },
+    {
+      "@type": "Country",
+      "name": "United States"
+    }
+  ],
+  "address": {
+    "@type": "PostalAddress",
+    "addressRegion": "ON",
+    "addressCountry": "CA"
+  },
   "serviceType": "Writing style guide consulting",
-  "audience": [{"@type": "Audience", "audienceType": "Growing organizations"}, {"@type": "Audience", "audienceType": "Nonprofit organizations"}, {"@type": "Audience", "audienceType": "Sport organizations"}],
+  "audience": [
+    {
+      "@type": "Audience",
+      "audienceType": "Growing organizations"
+    },
+    {
+      "@type": "Audience",
+      "audienceType": "Nonprofit organizations"
+    },
+    {
+      "@type": "Audience",
+      "audienceType": "Sport organizations"
+    }
+  ],
   "image": "https://housestyle.ca/og-image.png",
-  "founder": {"@type": "Person", "name": "Jacob Morris"},
-  "sameAs": ["https://housestyleca.substack.com", "https://www.instagram.com/housestyle_ca/"],
-  "knowsAbout": ["Writing style guides", "Brand voice", "Editorial standards", "Nonprofit communications", "Sport communications"],
+  "founder": {
+    "@type": "Person",
+    "@id": "https://housestyle.ca/about/#jacob",
+    "name": "Jacob Morris",
+    "url": "https://housestyle.ca/about/"
+  },
+  "sameAs": [
+    "https://housestyleca.substack.com",
+    "https://www.instagram.com/housestyle_ca/"
+  ],
+  "knowsAbout": [
+    "Writing style guides",
+    "Brand voice",
+    "Editorial standards",
+    "Nonprofit communications",
+    "Sport communications"
+  ],
   "hasOfferCatalog": {
     "@type": "OfferCatalog",
     "name": "Style guide services",
     "itemListElement": [
-      {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Voice Check"}, "price": "950", "priceCurrency": "CAD"},
-      {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Foundations"}, "priceSpecification": {"@type": "UnitPriceSpecification", "minPrice": 3500, "priceCurrency": "CAD"}},
-      {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Overhaul"}, "priceSpecification": {"@type": "UnitPriceSpecification", "minPrice": 3000, "priceCurrency": "CAD"}}
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Voice Check"
+        },
+        "price": "950",
+        "priceCurrency": "CAD"
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Foundations"
+        },
+        "priceSpecification": {
+          "@type": "UnitPriceSpecification",
+          "minPrice": 3500,
+          "priceCurrency": "CAD"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Overhaul"
+        },
+        "priceSpecification": {
+          "@type": "UnitPriceSpecification",
+          "minPrice": 3000,
+          "priceCurrency": "CAD"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Voice Partner",
+          "description": "Quarterly reviews of the guide as programs and channels change, plus a standing line for style questions."
+        },
+        "priceSpecification": {
+          "@type": "UnitPriceSpecification",
+          "minPrice": 650,
+          "priceCurrency": "CAD",
+          "unitText": "MONTH"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "AI-ready edition",
+          "description": "The guide rewritten as instructions an AI tool can follow, then tested on the client’s own drafts."
+        },
+        "priceSpecification": {
+          "@type": "UnitPriceSpecification",
+          "minPrice": 900,
+          "priceCurrency": "CAD"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Review and approval flow",
+          "description": "Who edits, who approves, how many rounds and where requests come in, written down."
+        },
+        "priceSpecification": {
+          "@type": "UnitPriceSpecification",
+          "minPrice": 950,
+          "priceCurrency": "CAD"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Team training",
+          "description": "A ninety-minute virtual session that walks writers, staff or volunteers through the guide."
+        },
+        "priceSpecification": {
+          "@type": "UnitPriceSpecification",
+          "minPrice": 650,
+          "priceCurrency": "CAD",
+          "unitText": "session"
+        }
+      }
     ]
   }
 }
 </script>
 
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&family=Inter:wght@400;600&display=swap">
-<link rel="stylesheet" href="tokens.css?v=20261219">
-<link rel="stylesheet" href="base.css?v=20261219">
-<link rel="stylesheet" href="book.css?v=20261219">
-<link rel="stylesheet" href="home.css?v=20261219">
+<link rel="stylesheet" href="tokens.css?v=20261219b">
+<link rel="stylesheet" href="base.css?v=20261219b">
+<link rel="stylesheet" href="book.css?v=20261219b">
+<link rel="stylesheet" href="home.css?v=20261219b">
 </head>
 <body data-book-bar>
 
@@ -120,7 +249,7 @@
 
   <section class="credits" aria-label="Background">
     <div class="container grid">
-      <p>Before Housestyle Co., Jacob Morris worked at <b>Canadian&nbsp;Olympic&nbsp;Committee</b><span class="sep" aria-hidden="true">·</span><b>AthletesCAN</b><span class="sep" aria-hidden="true">·</span><b>Mile&nbsp;27</b>, a PR consultancy he co-founded</p>
+      <p>Before Housestyle Co., Jacob Morris worked at <b>Canadian&nbsp;Olympic&nbsp;Committee</b> <span class="sep" aria-hidden="true">·</span> <b>AthletesCAN</b> <span class="sep" aria-hidden="true">·</span> <b>Mile&nbsp;27</b>, a PR consultancy he co-founded</p>
       <a href="work/">See sample work</a>
     </div>
   </section>
@@ -131,6 +260,7 @@
         <h2>The guide, in three parts</h2>
         <p>Each part builds on the last.</p>
       </div>
+      <p class="answer">Housestyle Co. is a one-person studio in Ontario that writes style guides for nonprofits and sport organizations across Canada and the United States. A style guide sets out how your organization writes, from voice and tone to the names of your programs and how you format a headline, so every writer, staff member and volunteer sounds like the same organization. Each guide is built on how you already write.</p>
       <ol class="rows">
         <li>
           <h3>Foundations</h3>
@@ -263,7 +393,7 @@ document.getElementById('year').textContent = new Date().getFullYear();
   });
 })();
 </script>
-<script src="book.js?v=20261219"></script>
-<script src="forms.js?v=20261219"></script>
+<script src="book.js?v=20261219b"></script>
+<script src="forms.js?v=20261219b"></script>
 </body>
 </html>
