@@ -19,7 +19,7 @@ A style guide here covers voice and tone, organization-specific terminology, and
 ## Free tools
 
 - [Style guide quiz](https://housestyle.ca/quiz/): eight questions on whether an organization needs a style guide, with a score and where to start.
-- [Voice checker](https://housestyle.ca/voice-checker/): paste a paragraph to see sentence length, reading level, passive voice, jargon and mixed spelling. Runs in the browser.
+- [Readability checker](https://housestyle.ca/voice-checker/): paste a paragraph to see sentence length, reading level, passive voice, jargon and mixed spelling. Runs in the browser.
 - [Voice match](https://housestyle.ca/voice-match/): pick between two versions of the same message eight times to get a voice profile.
 - [Style sheet builder](https://housestyle.ca/style-sheet-builder/): answer a few questions (spelling, Oxford comma, numbers, dates) and download a one-page style sheet.
 - [Style guide starter template](https://housestyle.ca/free-template/): a fill-in-the-blank first draft of a style guide.

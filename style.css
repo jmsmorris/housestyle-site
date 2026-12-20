@@ -326,3 +326,17 @@ a:focus-visible, button:focus-visible, .btn:focus-visible, summary:focus-visible
 }
 @media (max-width: 60rem) { .services.priced > .section-sub, .addons > .section-sub { margin-bottom: var(--space-lg); } }
 .price-intro .answer { color: var(--color-ink); }
+
+/* ---------- tools page: two groups, time on each card ---------- */
+.tool-group { display: grid; grid-template-columns: subgrid; grid-column: 1 / -1; row-gap: var(--space-sm); margin-bottom: var(--space-3xl); }
+.tool-group-title { grid-column: 1 / -1; font-size: var(--text-section); margin: 0; }
+.tool-group-note { grid-column: 1 / span 7; margin: 0 0 var(--space-md); color: var(--color-ink-2); font-size: var(--text-md); }
+.tool-group .tool-list { grid-column: 1 / -1; }
+.tool-time { display: block; font-size: var(--text-sm); font-weight: 600; color: var(--color-ink); margin-bottom: var(--space-2xs); }
+@media (max-width: 60rem) { .tool-group-note { grid-column: 1 / -1; } }
+
+/* ---------- free template: a look at page one, above the form ---------- */
+.tpl-preview { margin: 0 0 var(--space-sm); }
+.tpl-preview img { display: block; width: 100%; max-width: 190px; height: auto; margin-inline: auto; border: 1px solid var(--color-rule); box-shadow: 0 12px 28px -18px rgba(34, 37, 31, 0.45); transform: rotate(-1.5deg); }
+.tpl-preview figcaption { text-align: center; font-size: var(--text-sm); color: var(--color-ink-2); margin-top: var(--space-sm); }
+@media (prefers-reduced-motion: reduce) { .tpl-preview img { transform: none; } }

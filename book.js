@@ -7,6 +7,21 @@
 // Load this before forms.js, which wires up the form it adds.
 (function () {
   var CALENDAR = 'https://calendar.app.google/ULMidS1yRznF6jX36';
+
+  // A Voice Check card that tool result panels fill with a line about the visitor's own result.
+  window.voiceCheckOffer = function (title, lead) {
+    var card = document.createElement('div');
+    card.className = 'offer-card';
+    var bits = [['p', 'offer-card-label', 'Voice Check · C$950, fixed'], ['p', 'offer-card-title', title], ['p', 'offer-card-body', lead],
+      ['p', 'offer-card-body', 'Send me 12 recent pieces. Within ten business days you get three of them redlined, a one-page rule sheet with your first ten rules, and a sixty-minute call. If your team wouldn’t use the rule sheet, I’ll take C$200 off the invoice.']];
+    bits.forEach(function (b) { var el = document.createElement(b[0]); el.className = b[1]; el.textContent = b[2]; card.appendChild(el); });
+    var acts = document.createElement('div');
+    acts.className = 'offer-card-actions';
+    acts.innerHTML = '<a class="btn" href="../pricing/#book-voice-check" data-open-voice-check>Book a Voice Check</a>' +
+      '<a class="offer-card-alt" href="' + CALENDAR + '" target="_blank" rel="noopener">Or pick a time to talk first</a>';
+    card.appendChild(acts);
+    return card;
+  };
   var dialog = document.getElementById('voice-check-dialog');
 
   if (!dialog) {

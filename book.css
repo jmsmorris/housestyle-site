@@ -25,3 +25,25 @@
   .book-bar .btn:focus-visible { outline: 2px solid var(--color-paper-3); outline-offset: 3px; }
 }
 @media (max-width: 40rem) and (prefers-reduced-motion: reduce) { .book-bar { transition: none; } }
+
+/* ---------- end of a blog post: author card and an offer that fits the post ---------- */
+.post-end { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr); gap: var(--space-xl); margin-top: var(--section-gap-s); padding-top: var(--space-xl); border-top: 1px solid var(--color-rule-strong); }
+.post-author p { margin: 0; color: var(--color-ink-2); line-height: 1.6; max-width: 44ch; }
+.post-author .post-author-name { font-family: var(--font-display); font-size: var(--text-title); font-weight: 600; color: var(--color-ink); margin-bottom: var(--space-xs); }
+.post-author a { color: inherit; text-decoration-color: var(--color-accent); text-underline-offset: 0.2em; }
+.post-offer, .offer-card { background: var(--color-ink); color: var(--color-paper-3); border-radius: var(--radius-card); padding: var(--space-xl); display: flex; flex-direction: column; gap: var(--space-sm); }
+.post-offer p, .offer-card p { margin: 0; }
+.post-offer-label, .offer-card-label { font-size: var(--text-sm); color: var(--color-paper-2); letter-spacing: 0.02em; }
+.post-offer-title, .offer-card-title { font-family: var(--font-display); font-size: var(--text-section); font-weight: 600; line-height: 1.1; letter-spacing: var(--tracking-display); color: var(--color-paper); }
+.post-offer-body, .offer-card-body { line-height: 1.6; max-width: 56ch; color: var(--color-paper-3); }
+.post-offer-actions, .offer-card-actions { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-sm) var(--space-lg); margin-top: var(--space-sm); }
+.post-offer .btn, .offer-card .btn { display: inline-flex; align-items: center; min-height: 48px; padding: var(--space-sm) var(--space-lg); font-weight: 600; border-radius: var(--radius-card); background: var(--color-accent); color: var(--color-accent-ink); text-decoration: none; }
+.post-offer .btn:hover, .offer-card .btn:hover { background: var(--color-paper-3); color: var(--color-ink); }
+.post-offer-alt, .offer-card-alt { color: var(--color-paper-3); text-decoration-color: var(--color-accent); text-underline-offset: 0.2em; min-height: 44px; display: inline-flex; align-items: center; }
+.post-offer-alt:hover, .offer-card-alt:hover { color: var(--color-paper); }
+.offer-card { margin-top: var(--space-xl); }
+.offer-card-title { font-size: var(--text-xl); }
+@media (max-width: 60rem) { .post-end { grid-template-columns: minmax(0, 1fr); } }
+.offer-card a.offer-card-alt, .post-offer a.post-offer-alt { color: var(--color-paper-3); }
+.offer-card a.offer-card-alt:hover, .post-offer a.post-offer-alt:hover { color: var(--color-paper); }
+.offer-card a.btn, .post-offer a.btn { color: var(--color-accent-ink); }

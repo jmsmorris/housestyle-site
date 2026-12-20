@@ -12,7 +12,7 @@
   gtag('config', 'G-KDSK4P2324');
 </script>
 
-<title>Free Voice Checker: Check Sentence Length, Reading Level and Jargon—Housestyle Co.</title>
+<title>Free Readability Checker: Reading Level, Long Sentences, Passive Voice and Jargon—Housestyle Co.</title>
 <meta name="description" content="Paste a paragraph and see its reading level, long sentences, passive voice, jargon and mixed Canadian and US spelling. Free, and your text stays in your browser.">
 <meta name="robots" content="index, follow">
 <meta name="author" content="Jacob Morris">
@@ -21,27 +21,27 @@
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://housestyle.ca/voice-checker/">
 <meta property="og:site_name" content="Housestyle Co.">
-<meta property="og:title" content="Free voice checker: how does your writing read?">
+<meta property="og:title" content="Free readability checker: how easy is your writing to read?">
 <meta property="og:description" content="Paste a paragraph and see its reading level, long sentences, passive voice, jargon and mixed spelling. Your text stays in your browser.">
 <meta property="og:image" content="https://housestyle.ca/share/voice-checker.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="“How does your writing read?” on a Housestyle Co. title card">
+<meta property="og:image:alt" content="“How easy is your writing to read?” on a Housestyle Co. title card">
 <meta property="og:locale" content="en_CA">
 
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Free voice checker: how does your writing read?">
+<meta name="twitter:title" content="Free readability checker: how easy is your writing to read?">
 <meta name="twitter:description" content="Paste a paragraph and see its reading level, long sentences, passive voice, jargon and mixed spelling. Your text stays in your browser.">
 <meta name="twitter:image" content="https://housestyle.ca/share/voice-checker.png">
-<meta name="twitter:image:alt" content="“How does your writing read?” on a Housestyle Co. title card">
+<meta name="twitter:image:alt" content="“How easy is your writing to read?” on a Housestyle Co. title card">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&family=Inter:wght@400;600&display=swap">
-<link rel="stylesheet" href="../tokens.css?v=20261219b">
-<link rel="stylesheet" href="../base.css?v=20261219b">
-<link rel="stylesheet" href="../book.css?v=20261219b">
-<link rel="stylesheet" href="../style.css?v=20261219b">
+<link rel="stylesheet" href="../tokens.css?v=20261219c">
+<link rel="stylesheet" href="../base.css?v=20261219c">
+<link rel="stylesheet" href="../book.css?v=20261219c">
+<link rel="stylesheet" href="../style.css?v=20261219c">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 fill=%22%23EDE4C8%22/><rect x=%2222%22 y=%2222%22 width=%2256%22 height=%2256%22 fill=%22none%22 stroke=%22%23B8402C%22 stroke-width=%228%22/></svg>">
 
 <script type="application/ld+json">
@@ -50,7 +50,7 @@
   "@graph": [
     {
       "@type": "WebApplication",
-      "name": "Voice checker",
+      "name": "Readability checker",
       "url": "https://housestyle.ca/voice-checker/",
       "description": "Paste a paragraph and see its reading level, long sentences, passive voice, jargon and mixed Canadian and US spelling.",
       "applicationCategory": "UtilitiesApplication",
@@ -87,7 +87,7 @@
         {
           "@type": "ListItem",
           "position": 3,
-          "name": "Voice checker",
+          "name": "Readability checker",
           "item": "https://housestyle.ca/voice-checker/"
         }
       ]
@@ -111,8 +111,8 @@
   </div>
 </nav>
 <div class="container page"><header class="article-header">
-    <h1 class="article-title">How does your writing read?</h1>
-    <p class="article-meta">Free voice checker</p>
+    <h1 class="article-title">How easy is your writing to read?</h1>
+    <p class="article-meta">Free readability checker</p>
   </header>
 
   <main>
@@ -140,6 +140,7 @@
       <p class="vc-legend"><span><span class="hl-long">Long sentence</span></span><span><span class="hl-passive">Possible passive</span></span><span><span class="hl-jargon">Jargon</span></span><span><span class="hl-spell">Spelling</span></span></p>
       <div class="vc-text" id="vc-marked"></div>
       <ul class="vc-notes" id="vc-notes"></ul>
+      <div id="vc-offer"></div>
     </section>
 
     <h2>What the numbers mean</h2>
@@ -149,9 +150,9 @@
     <p><strong>Spelling</strong> looks for a mix of Canadian and US forms, such as colour and color in the same piece. Canadian spelling keeps the “ou” and “re” (colour, centre) but uses “ize” (organize).</p>
 
     <h2>What it can’t check</h2>
-    <p>The checker reads mechanics. It can’t tell whether a paragraph sounds like your organization, uses your program names the right way or matches what your team agreed. That’s what a style guide is for. A <a href="../pricing/">Voice Check</a> compares a sample of your writing against how you want to sound and tells you where it drifts.</p>
+    <p>The checker reads mechanics. It can’t tell whether a paragraph sounds like your organization, uses your program names the right way or matches what your team agreed. That’s what a style guide is for. A <a href="../pricing/#book-voice-check" data-open-voice-check>Voice Check</a> compares a sample of your writing against how you want to sound and tells you where it drifts.</p>
     <div class="cta-row">
-      <a class="btn btn-primary" href="../pricing/#book-voice-check">Book a Voice Check</a>
+      <a class="btn btn-primary" href="../pricing/#book-voice-check" data-open-voice-check>Book a Voice Check</a>
       <a class="btn btn-secondary" href="../voice-match/">Try voice match</a>
     </div>
   </article>
@@ -337,6 +338,13 @@
     if (r.found.ise.length) {
       notes.appendChild(note('British "-ise" spelling. ', quoteList(uniq(r.found.ise).slice(0, 4)) + '. Canadian and US spelling both use "-ize": organize, recognize.'));
     }
+    var offerBox = document.getElementById('vc-offer');
+    offerBox.innerHTML = '';
+    if (window.voiceCheckOffer && r.words >= 40) {
+      var issues = long.length + p.length + j.length + (r.mixed ? 1 : 0);
+      offerBox.appendChild(window.voiceCheckOffer('This checks mechanics. A Voice Check checks voice.',
+        'This paragraph reads at grade ' + g.toFixed(1) + (issues ? ', with ' + issues + (issues === 1 ? ' thing' : ' things') + ' to look at' : '') + '. What the checker can’t tell you is whether it sounds like the rest of what your organization publishes. A Voice Check compares 12 of your real pieces and shows where they disagree.'));
+    }
     var bangs = (r.text.match(/!/g) || []).length;
     if (bangs > 1) notes.appendChild(note(bangs + ' exclamation marks. ', 'More than one in a short piece starts to sound like shouting.'));
   }
@@ -366,7 +374,7 @@
 </footer>
 
 <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
-<script src="../book.js?v=20261219b"></script>
-<script src="../forms.js?v=20261219b"></script>
+<script src="../book.js?v=20261219c"></script>
+<script src="../forms.js?v=20261219c"></script>
 </body>
 </html>

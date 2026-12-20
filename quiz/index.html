@@ -38,10 +38,10 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&family=Inter:wght@400;600&display=swap">
-<link rel="stylesheet" href="../tokens.css?v=20261219b">
-<link rel="stylesheet" href="../base.css?v=20261219b">
-<link rel="stylesheet" href="../book.css?v=20261219b">
-<link rel="stylesheet" href="../style.css?v=20261219b">
+<link rel="stylesheet" href="../tokens.css?v=20261219c">
+<link rel="stylesheet" href="../base.css?v=20261219c">
+<link rel="stylesheet" href="../book.css?v=20261219c">
+<link rel="stylesheet" href="../style.css?v=20261219c">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 fill=%22%23EDE4C8%22/><rect x=%2222%22 y=%2222%22 width=%2256%22 height=%2256%22 fill=%22none%22 stroke=%22%23B8402C%22 stroke-width=%228%22/></svg>">
 
 <script type="application/ld+json">
@@ -130,6 +130,7 @@
       <p id="result-score" class="quiz-score"></p>
       <p id="result-summary"></p>
       <div id="result-gaps"></div>
+      <div id="result-offer"></div>
       <div class="cta-row" id="result-ctas"></div>
       <p class="quiz-retake"><a href="#" id="quiz-retake">Retake the quiz</a></p>
     </section>
@@ -181,10 +182,10 @@
      ctas: [["../free-template/index.html", "Get the free template", "btn-primary"]]},
     {max: 10, title: "Starting to drift",
      text: "Your writing is drifting in a few specific places. Writing down the decisions behind those gaps, once, will stop the same questions from coming back.",
-     ctas: [["../free-template/index.html", "Get the free template", "btn-primary"], ["../pricing/index.html#book-voice-check", "Book a Voice Check", "btn-secondary"]]},
+     ctas: [["../free-template/index.html", "Get the free template", "btn-secondary"]]},
     {max: 16, title: "Time to write it down",
      text: "Your team is answering the same writing questions over and over, in different ways. A style guide built around how you actually communicate is the fix.",
-     ctas: [["../pricing/index.html#book-voice-check", "Book a Voice Check", "btn-primary"], ["../free-template/index.html", "Get the free template", "btn-secondary"]]}
+     ctas: [["../free-template/index.html", "Get the free template", "btn-secondary"]]}
   ];
   var holder = document.getElementById("quiz-questions");
   Q.forEach(function (item, i) {
@@ -243,6 +244,15 @@
       });
       g.appendChild(ul);
     }
+    var offer = document.getElementById("result-offer");
+    offer.innerHTML = "";
+    if (window.voiceCheckOffer && total > 4) {
+      var n = gaps.length;
+      var lead = total > 10
+        ? "You scored " + total + " out of 16. Your team is settling the same writing questions over and over" + (n ? ", in " + n + (n === 1 ? " area" : " areas") + " at least" : "") + ". A Voice Check uses your real writing to settle your first ten rules."
+        : "You scored " + total + " out of 16, so the drift is still small" + (n ? " and limited to " + n + (n === 1 ? " area" : " areas") : "") + ". A Voice Check shows exactly where, using your real writing, before it spreads.";
+      offer.appendChild(window.voiceCheckOffer(total > 10 ? "Settle it with your own writing" : "Catch the drift early", lead));
+    }
     var c2 = document.getElementById("result-ctas");
     c2.innerHTML = "";
     band.ctas.forEach(function (x) {
@@ -275,7 +285,7 @@
 </footer>
 
 <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
-<script src="../book.js?v=20261219b"></script>
-<script src="../forms.js?v=20261219b"></script>
+<script src="../book.js?v=20261219c"></script>
+<script src="../forms.js?v=20261219c"></script>
 </body>
 </html>
