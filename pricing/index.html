@@ -35,6 +35,7 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&family=Inter:wght@400;600&display=swap">
 <link rel="stylesheet" href="../tokens.css">
 <link rel="stylesheet" href="../base.css">
+<link rel="stylesheet" href="../book.css">
 <link rel="stylesheet" href="../style.css">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 fill=%22%23EDE4C8%22/><rect x=%2222%22 y=%2222%22 width=%2256%22 height=%2256%22 fill=%22none%22 stroke=%22%23B8402C%22 stroke-width=%228%22/></svg>">
 <script type="application/ld+json">
@@ -110,7 +111,7 @@
 }
 </script>
 </head>
-<body class="page-pricing">
+<body class="page-pricing" data-book-bar>
 <nav class="nav" aria-label="Primary">
   <div class="container">
     <a class="wordmark" href="../" aria-label="Housestyle Co., home">Housestyle Co<span>.</span></a>
@@ -152,14 +153,25 @@
     <a class="btn btn-primary" href="../#contact" data-open-voice-check>Book a Voice Check</a>
   </div>
 
+  <section class="fit" aria-labelledby="fit-title">
+    <h2 class="section-title" id="fit-title">Which one fits?</h2>
+    <ul class="fit-list">
+      <li><a href="#foundations"><span class="fit-say">“We’ve never written our rules down.”</span><span class="fit-name">Foundations</span><span class="fit-price">from C$3,500</span></a></li>
+      <li><a href="#overhaul"><span class="fit-say">“We have a guide, but it’s out of date or ignored.”</span><span class="fit-name">Overhaul</span><span class="fit-price">from C$3,000</span></a></li>
+      <li><a href="#voice-partner"><span class="fit-say">“Our guide exists, and we need it kept current.”</span><span class="fit-name">Voice Partner</span><span class="fit-price">from C$650 a month</span></a></li>
+    </ul>
+    <p class="fit-unsure">Not sure yet? Start with the <a href="#book-voice-check" data-open-voice-check>C$950 Voice Check</a>. The full fee counts toward Foundations.</p>
+  </section>
+
   <section class="services priced" id="packages">
     <h2 class="section-title">The guide, in three parts</h2>
-    <p class="section-sub">Numbered the way a real style manual is&mdash;each section builds on the last.</p>
+    <p class="section-sub">Each part builds on the last.</p>
 
-    <div class="entry">
+    <div class="entry" id="foundations">
       <div>
         <h3 class="entry-title">Foundations</h3>
         <p class="entry-body">A content audit, stakeholder interviews, and a first-version guide covering voice, tone, terminology, and formatting. Every Foundations guide includes your review and approval flow and a ninety-minute team training session, so the guide gets used once it's delivered. Packages scale from a team of one to a national body with provincial and club members.</p>
+        <a class="btn btn-secondary entry-quote" href="../#contact" data-quote="Foundations">Ask for a quote</a>
       </div>
       <div class="price">
         <span class="price-from">from</span>
@@ -167,10 +179,11 @@
       </div>
     </div>
 
-    <div class="entry">
+    <div class="entry" id="overhaul">
       <div>
         <h3 class="entry-title">Overhaul</h3>
         <p class="entry-body">For organizations with an outdated or inconsistent guide already in place. A gap analysis against current content, then a revised and expanded edition.</p>
+        <a class="btn btn-secondary entry-quote" href="../#contact" data-quote="Overhaul">Ask for a quote</a>
       </div>
       <div class="price">
         <span class="price-from">from</span>
@@ -178,11 +191,12 @@
       </div>
     </div>
 
-    <div class="entry">
+    <div class="entry" id="voice-partner">
       <div>
         <h3 class="entry-title">Voice Partner</h3>
         <p class="entry-body">A few hours a month to keep the guide current: style questions answered within two business days, a quarterly refresh, and a second set of eyes on the pieces that matter most, like an appeal, a grant, or a sponsor deck. If I ever take longer than two business days, a week of that month's fee comes off your bill.</p>
         <p class="entry-terms">Six-month minimum, then month to month. Every answer comes from me, never a subcontractor.</p>
+        <a class="btn btn-secondary entry-quote" href="../#contact" data-quote="Voice Partner">Ask for a quote</a>
       </div>
       <div class="price">
         <span class="price-from">from</span>
@@ -221,6 +235,20 @@
     </div>
   </section>
 
+  <section class="faq" aria-labelledby="faq-title">
+    <h2 class="section-title" id="faq-title">Questions before you book</h2>
+    <div class="faq-list">
+      <details><summary>How much does a style guide cost?</summary><p>A first guide (Foundations) starts at C$3,500, and a revised edition of a guide you already have (Overhaul) starts at C$3,000. The price depends on how many people write for you and how many channels you publish on, so I confirm your quote after a first call. All prices are in Canadian dollars, plus HST.</p></details>
+      <details><summary>What happens in a Voice Check, and how long does it take?</summary><p>You send 12 recent pieces from at least three channels. Within ten business days you get three of them redlined, a one-page rule sheet with the first ten rules, and a sixty-minute call to go through both.</p></details>
+      <details><summary>Do we lose the Voice Check fee if we go ahead with a guide?</summary><p>No. If you go ahead with Foundations within 60 days, the full C$950 counts toward it. The rule sheet is yours either way, and if your team wouldn’t use it, tell me on the call and I won’t send the invoice.</p></details>
+      <details><summary>We already have a style guide. Which one is for us?</summary><p>If it’s out of date or inconsistent, an Overhaul: a gap analysis against what you publish now, then a revised edition. If it works and just needs keeping current, Voice Partner.</p></details>
+      <details><summary>Do you work with national and provincial sport organizations?</summary><p>Yes. Packages scale from a team of one to a national body with provincial and club members.</p></details>
+      <details><summary>Who will we work with?</summary><p>Me. Housestyle Co. is a one-person studio, and every edit and every answer comes from me, never a junior writer or a subcontractor.</p></details>
+      <details><summary>Do you work outside Ontario?</summary><p>Yes. I’m based in Ontario and work with organizations across Canada and the United States.</p></details>
+      <details><summary>Can the guide work with AI writing tools?</summary><p>Yes. The AI-ready edition, from C$900, rewrites your guide as instructions an AI tool can follow, then tests it on your own drafts.</p></details>
+    </div>
+  </section>
+
   <div class="template-cta">
     <p class="template-cta-label">Free template</p>
     <p class="template-cta-title">Not ready for a guide yet?</p>
@@ -232,7 +260,7 @@
     <h2 class="closing-line">Let's put it in writing.</h2>
     <p class="section-sub">Tell me a bit about your organization and what you're working with today, and I'll send a quote.</p>
     <div class="cta-row">
-      <a class="btn btn-primary" href="../#contact">Get in touch</a>
+      <a class="btn btn-primary" href="../#contact" data-quote="">Ask for a quote</a>
       <a class="btn btn-secondary" href="https://calendar.app.google/ULMidS1yRznF6jX36" target="_blank" rel="noopener">Book a call</a>
     </div>
   </section>
@@ -244,53 +272,12 @@
   </div>
 </footer>
 
-<dialog class="form-dialog" id="voice-check-dialog" aria-labelledby="voice-check-title">
-  <button type="button" class="dialog-close" aria-label="Close">&times;</button>
-  <p class="template-cta-label">Start here</p>
-  <h2 class="dialog-title" id="voice-check-title">Book a Voice Check</h2>
-  <p class="dialog-body">Tell me a bit about your organization, and I'll be in touch to set up the call.</p>
-  <form class="site-form" data-crm-form="voice-check" data-success="Thanks. Your note is in. If you’d like to pick a time for the call now, use the button below." data-success-link="https://calendar.app.google/ULMidS1yRznF6jX36" data-success-link-text="Book the call">
-      <div class="form-row">
-        <div class="form-field"><label for="vc-first">First name</label><input id="vc-first" name="firstname" autocomplete="given-name"></div>
-        <div class="form-field"><label for="vc-last">Last name</label><input id="vc-last" name="lastname" autocomplete="family-name"></div>
-      </div>
-      <div class="form-field"><label for="vc-email">Email <span class="req" aria-hidden="true">*</span></label><input id="vc-email" type="email" name="email" autocomplete="email" required></div>
-      <div class="form-field"><label for="vc-company">Company name <span class="req" aria-hidden="true">*</span></label><input id="vc-company" name="company" autocomplete="organization" required></div>
-      <div class="form-field"><label for="vc-message">Tell us a little bit about your writing.</label><textarea id="vc-message" name="message" rows="4"></textarea></div>
-      <div class="form-trap" aria-hidden="true"><label for="vc-website">Leave this empty</label><input id="vc-website" name="website" tabindex="-1" autocomplete="off"></div>
-      <button type="submit" class="btn btn-primary">Send</button>
-      <p class="form-status" role="status" hidden></p>
-    </form>
-    <noscript><p class="form-status is-error">This form needs JavaScript. Email hello@housestyle.ca instead.</p></noscript>
-</dialog>
 
 <script>
 document.getElementById('year').textContent = new Date().getFullYear();
 
-(function(){
-  var dialog = document.getElementById('voice-check-dialog');
-
-  document.querySelectorAll('[data-open-voice-check]').forEach(function(link){
-    link.addEventListener('click', function(event){
-      // Without dialog support, fall back to the contact form.
-      if (!dialog.showModal) return;
-      event.preventDefault();
-      dialog.showModal();
-    });
-  });
-
-  // Links from other pages (#book-voice-check) open the form straight away.
-  if (location.hash === '#book-voice-check' && dialog.showModal) {
-    dialog.showModal();
-    history.replaceState(null, '', location.pathname + location.search);
-  }
-  dialog.querySelector('.dialog-close').addEventListener('click', function(){ dialog.close(); });
-  // Close when the dimmed area outside the box is clicked.
-  dialog.addEventListener('click', function(event){
-    if (event.target === dialog) dialog.close();
-  });
-})();
 </script>
+<script src="../book.js"></script>
 <script src="../forms.js"></script>
 </body>
 </html>

@@ -66,9 +66,10 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&family=Inter:wght@400;600&display=swap">
 <link rel="stylesheet" href="tokens.css">
 <link rel="stylesheet" href="base.css">
+<link rel="stylesheet" href="book.css">
 <link rel="stylesheet" href="home.css">
 </head>
-<body>
+<body data-book-bar>
 
 <nav class="nav" aria-label="Primary">
   <div class="container">
@@ -90,7 +91,7 @@
       <h1>Style guides for nonprofits and sport organizations</h1>
       <p class="lead">So you always sound like yourselves, no matter who’s holding the pen.</p>
       <div class="hero-actions">
-        <a class="btn" href="pricing/#book-voice-check">Book a Voice Check</a>
+        <a class="btn" href="pricing/#book-voice-check" data-open-voice-check>Book a Voice Check</a>
         <span class="price-note">C$950, fixed price. If your team wouldn’t use the rule sheet, I won’t send the invoice. Or <a class="act-quiet" href="quiz/">take the two-minute quiz</a> first.</span>
       </div>
     </div>
@@ -161,7 +162,7 @@
         <div><dt>A sixty-minute call</dt><dd>Bring whoever approves your writing.</dd></div>
       </dl>
       <div class="offer-actions">
-        <a class="btn" href="pricing/#book-voice-check">Book a Voice Check</a>
+        <a class="btn" href="pricing/#book-voice-check" data-open-voice-check>Book a Voice Check</a>
         <a class="btn btn-ghost" href="https://calendar.app.google/ULMidS1yRznF6jX36" target="_blank" rel="noopener">Pick a time to talk first</a>
       </div>
     </div>
@@ -262,6 +263,7 @@ document.getElementById('year').textContent = new Date().getFullYear();
   });
 })();
 </script>
+<script src="book.js"></script>
 <script src="forms.js"></script>
 </body>
 </html>

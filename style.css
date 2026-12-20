@@ -239,14 +239,6 @@ mark { background: none; color: inherit; }
 .sheet dd { margin: 0; color: var(--color-ink-2); }
 .sheet-empty { color: var(--color-ink-2); font-style: italic; }
 
-/* ---------- the Voice Check dialog (pricing) ---------- */
-.form-dialog { border: 0; border-radius: var(--radius-card); background: var(--color-paper); color: var(--color-ink); padding: var(--space-xl); width: calc(100% - var(--space-xl)); max-width: 560px; max-height: calc(100dvh - var(--space-2xl)); overflow: auto; box-shadow: var(--shadow-dialog); }
-.form-dialog::backdrop { background: var(--color-scrim); }
-.dialog-close { position: absolute; top: var(--space-sm); right: var(--space-sm); background: none; border: 0; font-size: var(--text-2xl); line-height: 1; color: var(--color-ink-2); cursor: pointer; min-width: 44px; min-height: 44px; }
-.dialog-close:hover { color: var(--color-accent-text); }
-.dialog-title { font-family: var(--font-display); font-size: var(--text-2xl); font-weight: 600; margin: 0 0 var(--space-xs); }
-.dialog-body { color: var(--color-ink-2); line-height: 1.6; margin: 0; }
-.form-dialog .site-form { margin-top: var(--space-lg); }
 
 /* ---------- states ---------- */
 a:focus-visible, button:focus-visible, .btn:focus-visible, summary:focus-visible, [tabindex]:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 3px; }
@@ -302,3 +294,34 @@ a:focus-visible, button:focus-visible, .btn:focus-visible, summary:focus-visible
 .work-sheet h3:first-of-type { margin-top: 0; }
 .work-note { font-size: var(--text-sm); }
 @media (max-width: 640px) { .work-meta { grid-template-columns: 1fr; } .work-sheet { padding: var(--space-md); } }
+
+/* ---------- pricing: which one fits, quote buttons, questions ---------- */
+.fit { display: grid; grid-template-columns: subgrid; margin-top: var(--section-gap-s); row-gap: var(--space-lg); }
+.fit > .section-title { grid-column: 1 / -1; font-size: var(--text-section); margin: 0; }
+.fit-list { grid-column: 1 / -1; list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--gap-columns); }
+.fit-list a { display: flex; flex-direction: column; gap: var(--space-xs); height: 100%; padding: var(--space-lg); background: var(--color-paper-3); border: 1px solid var(--color-rule); border-radius: var(--radius-card); text-decoration: none; color: var(--color-ink); }
+.fit-list a:hover { border-color: var(--color-ink); }
+.fit-say { font-family: var(--font-display); font-size: var(--text-title); line-height: 1.3; margin-bottom: var(--space-md); }
+.fit-name { font-weight: 600; margin-top: auto; }
+.fit-price { font-size: var(--text-sm); color: var(--color-ink-2); }
+.fit-list a:hover .fit-name { color: var(--color-accent-text); }
+.fit-unsure { grid-column: 1 / -1; margin: 0; color: var(--color-ink-2); }
+.fit-unsure a { color: var(--color-ink); font-weight: 600; text-decoration-color: var(--color-accent); text-underline-offset: 0.2em; }
+.entry { scroll-margin-top: calc(var(--nav-h) + var(--space-lg)); }
+.entry-quote { margin-top: var(--space-md); }
+.faq { display: grid; grid-template-columns: subgrid; margin-top: var(--section-gap-s); align-items: start; }
+.faq > .section-title { grid-column: 1 / span 4; font-size: var(--text-section); margin: 0; position: sticky; top: calc(var(--nav-h) + var(--space-xl)); }
+.faq-list { grid-column: 5 / span 8; border-bottom: 1px solid var(--color-rule); }
+.faq details { border-top: 1px solid var(--color-rule); }
+.faq details:first-child { border-top-color: var(--color-rule-strong); }
+.faq summary { cursor: pointer; list-style: none; display: flex; justify-content: space-between; gap: var(--space-lg); align-items: baseline; padding-block: var(--space-md); min-height: 44px; font-family: var(--font-display); font-size: var(--text-title); font-weight: 600; }
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after { content: "+"; font-family: var(--font-body); font-weight: 400; color: var(--color-accent-text); flex-shrink: 0; }
+.faq details[open] summary::after { content: "\2212"; }
+.faq details p { margin: 0 0 var(--space-lg); color: var(--color-ink-2); line-height: 1.6; max-width: 62ch; }
+@media (max-width: 60rem) {
+  .fit-list { grid-template-columns: minmax(0, 1fr); gap: var(--space-md); }
+  .faq > .section-title, .faq-list, .services.priced > .section-sub, .addons > .section-sub { grid-column: 1 / -1; }
+  .faq > .section-title { position: static; margin-bottom: var(--space-lg); }
+}
+@media (max-width: 60rem) { .services.priced > .section-sub, .addons > .section-sub { margin-bottom: var(--space-lg); } }

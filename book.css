@@ -1,0 +1,27 @@
+/* Booking: the Voice Check dialog (built by book.js on every page) and the phone booking bar.
+ * Self-contained, so it works beside home.css or style.css. */
+
+.form-dialog { border: 0; border-radius: var(--radius-card); background: var(--color-paper); color: var(--color-ink); padding: var(--space-xl); width: calc(100% - var(--space-xl)); max-width: 560px; max-height: calc(100dvh - var(--space-2xl)); overflow: auto; box-shadow: var(--shadow-dialog); }
+.form-dialog::backdrop { background: var(--color-scrim); }
+.dialog-close { position: absolute; top: var(--space-sm); right: var(--space-sm); background: none; border: 0; font-size: var(--text-2xl); line-height: 1; color: var(--color-ink-2); cursor: pointer; min-width: 44px; min-height: 44px; }
+.dialog-close:hover { color: var(--color-accent-text); }
+.dialog-title { font-family: var(--font-display); font-size: var(--text-2xl); font-weight: 600; letter-spacing: var(--tracking-display); line-height: 1.1; margin: 0 var(--space-xl) var(--space-xs) 0; }
+.dialog-body { color: var(--color-ink-2); line-height: 1.6; margin: 0; }
+.dialog-talk { margin: var(--space-md) 0 0; padding: var(--space-sm) var(--space-md); background: var(--color-paper-2); border-radius: var(--radius-card); font-size: var(--text-sm); color: var(--color-ink-2); }
+.dialog-talk a { color: var(--color-ink); font-weight: 600; text-decoration-color: var(--color-accent); text-underline-offset: 0.2em; }
+.form-dialog .site-form { margin-top: var(--space-lg); display: flex; flex-direction: column; gap: var(--space-md); }
+.form-dialog [hidden] { display: none !important; }
+.form-dialog .btn, .book-bar .btn { display: inline-flex; align-items: center; align-self: flex-start; min-height: 48px; padding: var(--space-sm) var(--space-lg); font-size: var(--text-md); font-weight: 600; border: 0; border-radius: var(--radius-card); background: var(--color-accent); color: var(--color-accent-ink); text-decoration: none; cursor: pointer; }
+.form-dialog .btn:hover { background: var(--color-ink); color: var(--color-paper-3); }
+
+/* ---------- phone booking bar ---------- */
+.book-bar { display: none; }
+@media (max-width: 40rem) {
+  .book-bar { display: flex; position: fixed; left: 0; right: 0; bottom: 0; z-index: var(--z-sticky); align-items: center; justify-content: space-between; gap: var(--space-md); padding: var(--space-xs) var(--space-md) calc(var(--space-xs) + env(safe-area-inset-bottom, 0px)); background: var(--color-ink); color: var(--color-paper-3); transform: translateY(110%); transition: transform var(--dur-short) var(--ease-out); }
+  .book-bar.is-shown { transform: none; }
+  .book-bar p { margin: 0; font-weight: 600; font-size: var(--text-md); }
+  .book-bar p span { display: block; font-weight: 400; font-size: var(--text-sm); color: var(--color-paper-2); }
+  .book-bar .btn { min-height: 44px; padding-inline: var(--space-xl); }
+  .book-bar .btn:focus-visible { outline: 2px solid var(--color-paper-3); outline-offset: 3px; }
+}
+@media (max-width: 40rem) and (prefers-reduced-motion: reduce) { .book-bar { transition: none; } }
