@@ -340,3 +340,11 @@ a:focus-visible, button:focus-visible, .btn:focus-visible, summary:focus-visible
 .tpl-preview img { display: block; width: 100%; max-width: 190px; height: auto; margin-inline: auto; border: 1px solid var(--color-rule); box-shadow: 0 12px 28px -18px rgba(34, 37, 31, 0.45); transform: rotate(-1.5deg); }
 .tpl-preview figcaption { text-align: center; font-size: var(--text-sm); color: var(--color-ink-2); margin-top: var(--space-sm); }
 @media (prefers-reduced-motion: reduce) { .tpl-preview img { transform: none; } }
+
+/* ---------- guide and service pages: plain answer and contents ---------- */
+.article-body > .answer { font-size: var(--text-lead); line-height: 1.5; color: var(--color-ink); }
+.toc { background: var(--color-paper-2); border-radius: var(--radius-card); padding: var(--space-lg) var(--space-xl); }
+.toc-title { font-weight: 600; color: var(--color-ink); margin: 0 0 var(--space-xs); }
+.toc ol { margin: 0; padding-left: var(--space-lg); line-height: 1.8; }
+.toc a { color: var(--color-ink); text-decoration-color: var(--color-accent); text-underline-offset: 0.2em; }
+.article-body h2[id], .article-body h3[id] { scroll-margin-top: calc(var(--nav-h) + var(--space-lg)); }

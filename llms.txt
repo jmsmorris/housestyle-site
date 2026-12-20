@@ -12,6 +12,12 @@ A style guide here covers voice and tone, organization-specific terminology, and
 - [Voice Partner](https://housestyle.ca/pricing/): from C$650 per month. Ongoing style guide maintenance and support; style questions answered within two business days, or a week of that month's fee is credited; six-month minimum.
 - Add-ons: an AI-ready edition (from C$900), a review and approval flow (from C$950), and team training (from C$650 per session).
 
+## Guides and service pages
+
+- [How to write a style guide for your nonprofit](https://housestyle.ca/nonprofit-style-guide/): a step-by-step guide covering what to include, how to make the decisions, how long a guide should be, and how to roll it out.
+- [Style guide consultant for Canadian nonprofits and sport organizations](https://housestyle.ca/style-guide-consultant/): what Housestyle Co. does, how a project works, background, and prices.
+- [Style guides for sport organizations](https://housestyle.ca/sport-organizations/): what a style guide covers for national and provincial sport organizations and clubs, including names, athletes, results, para sport, and official languages.
+
 ## Sample work
 
 - [Sample work](https://housestyle.ca/work/): anonymized samples from a large Canadian charity's writing style guide (Jacob was an editor), brand guidelines he wrote for a national sport organization, and an AI style checker he built on the charity's guide.

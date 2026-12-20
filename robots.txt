@@ -1,3 +1,8 @@
+# Cloudflare adds its managed rules above these lines on the live site
+# (Security > Bots > "Manage your robots.txt"). They block AI-training
+# crawlers such as GPTBot, ClaudeBot, CCBot and Google-Extended, and leave
+# search crawlers allowed. Change those rules in Cloudflare, not here.
+
 User-agent: *
 Allow: /
 
