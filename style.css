@@ -348,3 +348,6 @@ a:focus-visible, button:focus-visible, .btn:focus-visible, summary:focus-visible
 .toc ol { margin: 0; padding-left: var(--space-lg); line-height: 1.8; }
 .toc a { color: var(--color-ink); text-decoration-color: var(--color-accent); text-underline-offset: 0.2em; }
 .article-body h2[id], .article-body h3[id] { scroll-margin-top: calc(var(--nav-h) + var(--space-lg)); }
+
+/* ---------- tap targets: the wordmark is at least 44px tall ---------- */
+.wordmark { display: inline-flex; align-items: center; min-height: 44px; }

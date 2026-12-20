@@ -53,7 +53,7 @@ a.btn { display: inline-flex; align-items: center; text-decoration: none; }
 .proof-head { display: flex; justify-content: space-between; align-items: center; gap: var(--space-md); flex-wrap: wrap; }
 .proof-caption { font-size: var(--text-sm); color: var(--color-muted); }
 .switch { display: inline-flex; border: 1px solid var(--color-rule-strong); border-radius: var(--radius-pill); padding: var(--space-3xs); background: var(--color-paper); }
-.switch button { white-space: nowrap; border: 0; background: none; color: var(--color-ink-2); font-size: var(--text-sm); padding: var(--space-xs) var(--space-md); border-radius: var(--radius-pill); cursor: pointer; min-height: 40px; }
+.switch button { white-space: nowrap; border: 0; background: none; color: var(--color-ink-2); font-size: var(--text-sm); padding: var(--space-xs) var(--space-md); border-radius: var(--radius-pill); cursor: pointer; min-height: 44px; }
 .switch button:hover { color: var(--color-ink); }
 .switch button[aria-pressed="true"] { background: var(--color-paper-3); color: var(--color-ink); font-weight: 600; }
 .switch button:active { transform: translateY(1px); }
@@ -192,3 +192,6 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--color-focus); o
   .steps, .cards { grid-template-columns: minmax(0, 1fr); }
   .index .what, .index .go { grid-column: 1 / -1; text-align: left; }
 }
+
+/* ---------- tap targets: every link people tap on a phone is at least 44px tall ---------- */
+.wordmark, .act, .credits a { display: inline-flex; align-items: center; min-height: 44px; }

@@ -7,14 +7,12 @@ If you've ever caught your organization calling itself a "Non-Profit" in one ema
 
 It's a small thing. It's also the thing that quietly tells your audience whether they're dealing with an organization that has its act together.
 
-## What a style guide actually is
-
+## What is a style guide?
 A style guide isn't a grammar textbook, and it isn't the same thing as a brand guide (though the two work well together). A brand guide covers how your organization *looks*—logo, colours, fonts. A style guide covers how your organization *sounds*: word choice, tone, punctuation, formatting, and the specific terms unique to your work.
 
 Think of it as the answer key to every "wait, how do we usually say this?" question your team has ever asked in a Slack thread.
 
-## The problem it solves
-
+## What problem does it solve?
 Most organizations don't set out to sound inconsistent. It happens gradually, as a natural side effect of growth:
 
 - More people are writing on the organization's behalf—staff, volunteers, board members, freelancers.

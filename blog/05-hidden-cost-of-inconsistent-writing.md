@@ -31,8 +31,7 @@ Every piece of published content is a small deposit into how an organization is 
 
 None of this shows up on a budget line labelled "inconsistency." It shows up as staff hours that feel slightly less efficient than they should be, freelancer invoices that run a little higher than expected, and a brand that never quite feels as polished as the work behind it deserves.
 
-## What it costs to fix
-
+## What does it cost to fix?
 A style guide is, by comparison, a fairly small and one-time investment—a focused project, not an ongoing overhead. It doesn't require new software, new headcount, or an ongoing subscription. It requires a document, built once around how your organization actually communicates, and revisited periodically to stay current.
 
 Measured against the slow, invisible cost of not having one, it's one of the higher-return investments a growing nonprofit or sport organization can make in its own communications infrastructure—precisely because the cost it's solving is one most organizations have stopped noticing.

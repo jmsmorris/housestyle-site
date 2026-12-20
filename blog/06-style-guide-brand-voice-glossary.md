@@ -7,38 +7,30 @@ If you've searched for help with "brand voice guidelines," "tone of voice docume
 
 Here's a plain definition of each term, so you can stop wondering if you're searching for the wrong thing.
 
-## Style guide
-
+## What is a style guide?
 A style guide is the umbrella term, and usually the most complete one. It covers voice and tone, grammar and punctuation conventions, organization-specific terminology, formatting standards, and often channel-specific notes. If a document does all of this in one place, "style guide" is almost always the right name for it&mdash;regardless of what it's actually called internally.
 
-## Brand voice guidelines
-
+## What are brand voice guidelines?
 Usually a narrower slice&mdash;just the voice and tone section of a full style guide, sometimes with visual brand elements (logo, colour) mixed in. If your document mostly answers "how should we sound?" without touching grammar or terminology, "brand voice guidelines" is probably the more accurate name for what you have. It's not wrong to want just this piece&mdash;plenty of organizations start here.
 
-## Tone of voice document
-
+## What is a tone of voice document?
 Nearly identical to brand voice guidelines, just a more common term in marketing and advertising circles than in nonprofit or sport-sector communications. Same underlying idea: how the organization sounds, described so a writer who's never worked there can imitate it.
 
-## Editorial guidelines
-
+## What are editorial guidelines?
 Common in publishing and media, but increasingly used by any organization with regular published content&mdash;newsletters, blog posts, reports. Tends to emphasize grammar, formatting, and fact-checking conventions more than voice and tone. A full style guide usually includes editorial guidelines as one section among several.
 
-## Communications playbook
-
+## What is a communications playbook?
 The broadest and vaguest of the bunch&mdash;sometimes it means a style guide, sometimes it means a full communications strategy with channels, audiences, and campaign planning included. If someone hands you a "playbook," check what's actually inside before assuming it does what a style guide does.
 
-## Writing standards / content standards
-
+## What are writing standards or content standards?
 Functionally close to a style guide, though the phrase shows up more often in government, higher education, and corporate contexts than in nonprofit or sport organizations. Same core purpose: a shared reference so multiple writers produce consistent output.
 
-## Why the terminology confusion happens
-
+## Why are the terms so easy to confuse?
 None of these terms are standardized. There's no governing body deciding that "style guide" means one specific thing and "brand voice guidelines" means another. Different industries, different organization sizes, and different individual writers all settled on different words for describing the same underlying need: **a shared, written reference for how an organization communicates, so it doesn't depend on any one person's memory.**
 
 That's the thing to search for, whatever you end up calling it.
 
-## What a brand voice and content style guide includes
-
+## What does a brand voice and content style guide include?
 Some organizations want both halves in one document: how you sound, and how you write things down. That combined version is what most people mean by a brand voice and content style guide. A useful one covers:
 
 - **Voice:** three to five words that describe how you sound, each with an example of what it looks like on the page and what it doesn't.
