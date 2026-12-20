@@ -63,6 +63,9 @@
 }
 </script>
 
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&family=Inter:wght@400;600&display=swap">
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="base.css">
 <link rel="stylesheet" href="home.css">
 </head>
 <body>
@@ -72,11 +75,11 @@
     <a class="wordmark" href="#top" aria-label="Housestyle Co., home">Housestyle Co<span>.</span></a>
     <div class="navlinks">
       <a href="#services">Services</a>
-      <a href="work/index.html">Work</a>
-      <a href="pricing/index.html">Pricing</a>
-      <a href="blog/index.html">Blog</a>
-      <a href="tools/index.html">Tools</a>
-      <a class="nav-cta" href="#contact">Contact</a>
+      <a href="work/">Work</a>
+      <a href="pricing/">Pricing</a>
+      <a href="blog/">Blog</a>
+      <a href="tools/">Tools</a>
+      <a class="nav-cta" href="pricing/#book-voice-check" data-open-voice-check>Book a Voice Check</a>
     </div>
   </div>
 </nav>
@@ -87,8 +90,8 @@
       <h1>Style guides for nonprofits and sport organizations</h1>
       <p class="lead">So you always sound like yourselves, no matter who’s holding the pen.</p>
       <div class="hero-actions">
-        <a class="act" href="pricing/index.html#book-voice-check">Book a Voice Check</a>
-        <span class="price-note">C$950, fixed price. Or <a class="act-quiet" href="quiz/index.html">take the two-minute quiz</a> first.</span>
+        <a class="btn" href="pricing/#book-voice-check">Book a Voice Check</a>
+        <span class="price-note">C$950, fixed price. If your team wouldn’t use the rule sheet, I won’t send the invoice. Or <a class="act-quiet" href="quiz/">take the two-minute quiz</a> first.</span>
       </div>
     </div>
 
@@ -114,6 +117,13 @@
 
 <main>
 
+  <section class="credits" aria-label="Background">
+    <div class="container grid">
+      <p>Before Housestyle Co., Jacob Morris worked at <b>Canadian&nbsp;Olympic&nbsp;Committee</b><span class="sep" aria-hidden="true">·</span><b>AthletesCAN</b><span class="sep" aria-hidden="true">·</span><b>Mile&nbsp;27</b>, a PR consultancy he co-founded</p>
+      <a href="work/">See sample work</a>
+    </div>
+  </section>
+
   <section id="services" class="services">
     <div class="container grid">
       <div class="head">
@@ -132,7 +142,7 @@
           <p class="price">from <b>C$3,000</b></p>
         </li>
         <li>
-          <h3>Maintenance</h3>
+          <h3>Voice Partner</h3>
           <p>Quarterly reviews as programs and channels change, plus a standing line for style questions.</p>
           <p class="price">from <b>C$650</b> a month</p>
         </li>
@@ -143,13 +153,17 @@
   <section class="offer" aria-labelledby="offer-title">
     <div class="container grid">
       <h2 id="offer-title">Not ready for a guide? Start with a Voice Check.</h2>
-      <p class="figure">C$950<small>fixed price, credited toward Foundations within 60 days</small></p>
+      <p class="figure">C$950<small>Fixed price, results within ten business days, credited toward Foundations within 60 days. If your team wouldn’t use the rule sheet, I won’t send the invoice.</small></p>
       <dl>
         <div><dt>Twelve of your pieces, reviewed</dt><dd>From at least three channels: a donor email, a news post, a sponsor deck.</dd></div>
         <div><dt>Three of them redlined</dt><dd>Every place they contradict each other on voice, terms or format.</dd></div>
         <div><dt>A one-page rule sheet</dt><dd>The first ten rules your team can use the next morning.</dd></div>
-        <div><dt>A sixty-minute call</dt><dd>Bring whoever approves your writing. <a class="act" href="pricing/index.html#book-voice-check">Book a Voice Check</a></dd></div>
+        <div><dt>A sixty-minute call</dt><dd>Bring whoever approves your writing.</dd></div>
       </dl>
+      <div class="offer-actions">
+        <a class="btn" href="pricing/#book-voice-check">Book a Voice Check</a>
+        <a class="btn btn-ghost" href="https://calendar.app.google/ULMidS1yRznF6jX36" target="_blank" rel="noopener">Pick a time to talk first</a>
+      </div>
     </div>
   </section>
 
@@ -160,11 +174,11 @@
         <p class="lead">Free, and most of them run in your browser.</p>
       </div>
       <ul class="index">
-        <li><a href="voice-checker/index.html"><span class="name">Voice checker</span><span class="what">Reading level, long sentences, jargon and mixed spelling.</span><span class="go">Open</span></a></li>
-        <li><a href="quiz/index.html"><span class="name">Style guide quiz</span><span class="what">Eight questions on where your writing has drifted.</span><span class="go">Take it</span></a></li>
-        <li><a href="voice-match/index.html"><span class="name">Which sounds like you?</span><span class="what">Pick between two versions and get a voice profile.</span><span class="go">Start</span></a></li>
-        <li><a href="style-sheet-builder/index.html"><span class="name">Style sheet builder</span><span class="what">Nine questions, one page to share with your team.</span><span class="go">Build one</span></a></li>
-        <li><a href="free-template/index.html"><span class="name">Starter template</span><span class="what">A fill-in-the-blank first draft.</span><span class="go">Get it</span></a></li>
+        <li><a href="voice-checker/"><span class="name">Voice checker</span><span class="what">Reading level, long sentences, jargon and mixed spelling.</span><span class="go">Open</span></a></li>
+        <li><a href="quiz/"><span class="name">Style guide quiz</span><span class="what">Eight questions on where your writing has drifted.</span><span class="go">Take it</span></a></li>
+        <li><a href="voice-match/"><span class="name">Which sounds like you?</span><span class="what">Pick between two versions and get a voice profile.</span><span class="go">Start</span></a></li>
+        <li><a href="style-sheet-builder/"><span class="name">Style sheet builder</span><span class="what">Nine questions, one page to share with your team.</span><span class="go">Build one</span></a></li>
+        <li><a href="free-template/"><span class="name">Starter template</span><span class="what">A fill-in-the-blank first draft.</span><span class="go">Get it</span></a></li>
       </ul>
     </div>
   </section>
@@ -184,7 +198,7 @@
   <section class="about" aria-label="Who builds the guide">
     <div class="container grid">
       <p class="statement">More than ten years in PR and communications across sport and nonprofit organizations, four of them building in-house style guides.</p>
-      <a class="act" href="about/index.html">About Jacob Morris</a>
+      <a class="act" href="about/">About Jacob Morris</a>
     </div>
   </section>
 
@@ -192,7 +206,7 @@
     <div class="container grid">
       <div class="head">
         <h2 id="posts-title">From the blog</h2>
-        <a class="act act-quiet" href="blog/index.html">See all posts</a>
+        <a class="act act-quiet" href="blog/">See all posts</a>
       </div>
       <div class="cards">
         <a class="post" href="blog/ai-style-checker-90-page-guide.html"><h3>My style guide runs almost 90 pages. The AI checker still got it wrong.</h3><p class="meta">Using your guide, <time datetime="2026-11-30">30 November 2026</time></p></a>
@@ -219,6 +233,7 @@
         <div class="form-field"><label for="contact-message">How can we help?</label><textarea id="contact-message" name="message" rows="4"></textarea></div>
         <div class="form-trap" aria-hidden="true"><label for="contact-website">Leave this empty</label><input id="contact-website" name="website" tabindex="-1" autocomplete="off"></div>
         <button type="submit" class="btn">Send</button>
+        <p class="form-next">Every message comes straight to me, and I’ll reply by email.</p>
         <p class="form-status" role="status" hidden></p>
       </form>
       <noscript><p class="form-status is-error">This form needs JavaScript. Email hello@housestyle.ca instead.</p></noscript>
@@ -229,7 +244,7 @@
 
 <footer class="colophon">
   <div class="container grid">
-    <p>&copy; <span id="year"></span> Housestyle Co. Writing style guides for growing organizations in Ontario and beyond. Write to <a href="mailto:hello@housestyle.ca">hello@housestyle.ca</a>, read <a href="about/index.html">about the studio</a>, see <a href="work/index.html">sample work</a>, get the <a href="free-template/index.html">free template</a>, subscribe to the <a href="https://housestyleca.substack.com" target="_blank" rel="noopener">newsletter</a>, or follow along on <a href="https://www.instagram.com/housestyle_ca/" target="_blank" rel="noopener">Instagram</a>.</p>
+    <p>&copy; <span id="year"></span> Housestyle Co. Writing style guides for growing organizations in Ontario and beyond. Write to <a href="mailto:hello@housestyle.ca">hello@housestyle.ca</a>, read <a href="about/">about the studio</a>, see <a href="work/">sample work</a>, get the <a href="free-template/">free template</a>, subscribe to the <a href="https://housestyleca.substack.com" target="_blank" rel="noopener">newsletter</a>, or follow along on <a href="https://www.instagram.com/housestyle_ca/" target="_blank" rel="noopener">Instagram</a>.</p>
   </div>
 </footer>
 

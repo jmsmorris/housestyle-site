@@ -12,6 +12,16 @@
   ],
   "redirects": [
     {
+      "source": "/index.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/:dir*/index.html",
+      "destination": "/:dir*/",
+      "permanent": true
+    },
+    {
       "source": "/blog/ai-style-checker-90-page-guide/",
       "destination": "/blog/ai-style-checker-90-page-guide.html",
       "permanent": true
